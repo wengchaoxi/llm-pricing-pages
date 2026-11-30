@@ -6,7 +6,7 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:50:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:01:41 GMT</lastBuildDate>
     <item>
       <title>NVIDIA Nemotron 3.5 Lightning 30B</title>
       <link>https://llmpricing.dev/m/nvidia/nvidia-nemotron-3-5-lightning-30b-a3b/</link>
@@ -68,7 +68,7 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Solar Mini 4.5 Preview</title>
+      <title>Solar Mini 4.5 (Preview)</title>
       <link>https://llmpricing.dev/m/upstage/solar-mini-4-5/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/upstage/solar-mini-4-5/</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>

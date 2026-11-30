@@ -1,13 +1,13 @@
 # LLM Pricing
 
-> Pricing, quality leaderboards and selection tools for 1423+ LLM/chat models across 329 providers. Data from models.dev and Artificial Analysis.
+> Pricing, quality leaderboards and selection tools for 1419+ LLM/chat models across 329 providers. Data from models.dev and Artificial Analysis.
 
 ## Overview
 
-- Models: 1423
+- Models: 1419
 - Providers: 329
 - Provider quotes: 10225
-- Data synced: 2026-11-29
+- Data synced: 2026-11-30
 
 ## About
 
@@ -26,7 +26,7 @@ Methodology:
 - Official media generation pricing: vendor pricing pages (65 models, checked 2026-11-10).
 - Quality, coding, agentic, speed & cost-per-task scores: Artificial Analysis.
 - Real-world usage (30-day tokens): OpenRouter.
-- Data is refreshed regularly (last sync 2026-11-29); prices are indicative — always confirm on each provider's official page.
+- Data is refreshed regularly (last sync 2026-11-30); prices are indicative — always confirm on each provider's official page.
 
 ## Key pages
 
