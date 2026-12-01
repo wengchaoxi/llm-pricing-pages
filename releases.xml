@@ -6,7 +6,49 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:01:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:36:33 GMT</lastBuildDate>
+    <item>
+      <title>Step 5</title>
+      <link>https://llmpricing.dev/m/stepfun/step-5/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/stepfun/step-5/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gemini Carbon Latest</title>
+      <link>https://llmpricing.dev/m/google/gemini-carbon-latest/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/google/gemini-carbon-latest/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gemini Hydrogen Latest</title>
+      <link>https://llmpricing.dev/m/google/gemini-hydrogen-latest/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/google/gemini-hydrogen-latest/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gemini Neon Latest</title>
+      <link>https://llmpricing.dev/m/google/gemini-neon-latest/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/google/gemini-neon-latest/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hemmingway-1</title>
+      <link>https://llmpricing.dev/m/hemmingway/hemmingway-1/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/hemmingway/hemmingway-1/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hemmingway-1.5</title>
+      <link>https://llmpricing.dev/m/hemmingway/hemmingway-1.5/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/hemmingway/hemmingway-1.5/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kimi Pro Latest</title>
+      <link>https://llmpricing.dev/m/moonshotai/kimi-pro-latest/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-pro-latest/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>NVIDIA Nemotron 3.5 Lightning 30B</title>
       <link>https://llmpricing.dev/m/nvidia/nvidia-nemotron-3-5-lightning-30b-a3b/</link>
@@ -23,6 +65,12 @@
       <title>evolve-beta</title>
       <link>https://llmpricing.dev/m/kitani/evolve-beta/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/kitani/evolve-beta/</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>inclusionAI: Ling 3.2 Air</title>
+      <link>https://llmpricing.dev/m/inclusionai/ling-3.2-air/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/inclusionai/ling-3.2-air/</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -59,12 +107,6 @@
       <title>GPT-6.2 Sol Healthcare</title>
       <link>https://llmpricing.dev/m/openai/gpt-6.2-sol-healthcare/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/openai/gpt-6.2-sol-healthcare/</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>HungerG Free</title>
-      <link>https://llmpricing.dev/m/misc/hungerg-free/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/misc/hungerg-free/</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -110,12 +152,6 @@
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>DaisyRose 27B</title>
-      <link>https://llmpricing.dev/m/radixark/daisyrose-27b/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/radixark/daisyrose-27b/</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Inkling 2 Mini</title>
       <link>https://llmpricing.dev/m/thinkingmachines/inkling-2-mini/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/thinkingmachines/inkling-2-mini/</guid>
@@ -132,6 +168,12 @@
       <link>https://llmpricing.dev/m/inclusionai/lingsante-3.1-air-vl/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/inclusionai/lingsante-3.1-air-vl/</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DaisyRose-27B</title>
+      <link>https://llmpricing.dev/m/radixark/daisyrose-27b/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/radixark/daisyrose-27b/</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>DeepSeek V4.1 Flash 1017 Abliterated CSF (jcartu)</title>
@@ -173,12 +215,6 @@
       <title>OrcaCyber Zero 1.0</title>
       <link>https://llmpricing.dev/m/orca/orcacyber-zero-1.0/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/orca/orcacyber-zero-1.0/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>SuperGemma4 26B Uncensored</title>
-      <link>https://llmpricing.dev/m/jiunsong/supergemma4-26b-uncensored/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/jiunsong/supergemma4-26b-uncensored/</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -270,42 +306,6 @@
       <link>https://llmpricing.dev/m/hyperresearch/ousia-1/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/hyperresearch/ousia-1/</guid>
       <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DeepSeek V4.1 Flash Abliterated</title>
-      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-abliterated/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-abliterated/</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GLM 5.3 Abliterated</title>
-      <link>https://llmpricing.dev/m/zhipuai/glm-5.3-abliterated/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.3-abliterated/</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GLM 5.3 Flash Abliterated</title>
-      <link>https://llmpricing.dev/m/zhipuai/glm-5.3-flash-abliterated/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.3-flash-abliterated/</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Gemini 4 Hydrogen</title>
-      <link>https://llmpricing.dev/m/google/gemini-4-hydrogen/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/google/gemini-4-hydrogen/</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ultramarine 1 Flash</title>
-      <link>https://llmpricing.dev/m/paperinstruments/ultramarine-1-flash/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/paperinstruments/ultramarine-1-flash/</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Baidu: ERNIE-5.5-Flash-Preview (free)</title>
-      <link>https://llmpricing.dev/m/baidu/ernie-5.5-flash-preview-free/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/baidu/ernie-5.5-flash-preview-free/</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
