@@ -6,7 +6,13 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 05:30:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:52:19 GMT</lastBuildDate>
+    <item>
+      <title>SubQ Savant 1.4</title>
+      <link>https://llmpricing.dev/m/subquadratic/subq-savant-1.4/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/subquadratic/subq-savant-1.4/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Beam 1.0 Contributor</title>
       <link>https://llmpricing.dev/m/reflection/beam-contributor/</link>
@@ -17,6 +23,24 @@
       <title>Ergo 1.0</title>
       <link>https://llmpricing.dev/m/amazon/ergo-1.0/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/amazon/ergo-1.0/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gemma 4 31B Heretic TEE</title>
+      <link>https://llmpricing.dev/m/google/gemma4-31b-heretic/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/google/gemma4-31b-heretic/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Inkling 2 Mini Uncensored TEE</title>
+      <link>https://llmpricing.dev/m/tee/inkling-2-mini-uncensored/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/tee/inkling-2-mini-uncensored/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Qwen3.8 27B Uncensored FP8 TEE</title>
+      <link>https://llmpricing.dev/m/tee/qwen3.8-27b-uncensored-fp8/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/tee/qwen3.8-27b-uncensored-fp8/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -86,12 +110,6 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>evolve-beta</title>
-      <link>https://llmpricing.dev/m/kitani/evolve-beta/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/kitani/evolve-beta/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>inclusionAI: Ling 3.2 Air</title>
       <link>https://llmpricing.dev/m/inclusionai/ling-3.2-air/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/inclusionai/ling-3.2-air/</guid>
@@ -134,7 +152,7 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Solar Mini 4.5 (Preview)</title>
+      <title>Solar Mini 4.5 Preview</title>
       <link>https://llmpricing.dev/m/upstage/solar-mini-4-5/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/upstage/solar-mini-4-5/</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
@@ -288,24 +306,6 @@
       <link>https://llmpricing.dev/m/microsoft/mai-code-2/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/microsoft/mai-code-2/</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>MAI Code 2 Flash</title>
-      <link>https://llmpricing.dev/m/microsoft/mai-code-2-flash/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/microsoft/mai-code-2-flash/</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DeepSeek V4.1 Flash 1017 Abliterated</title>
-      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-abliterated/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-abliterated/</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DeepSeek V4.1 Flash 1017 Abliterated Thinking</title>
-      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-abliterated-thinking/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-abliterated-thinking/</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
