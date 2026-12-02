@@ -1,13 +1,13 @@
 # LLM Pricing
 
-> Pricing, quality leaderboards and selection tools for 1364+ LLM/chat models across 326 providers. Data from models.dev and Artificial Analysis.
+> Pricing, quality leaderboards and selection tools for 1386+ LLM/chat models across 328 providers. Data from models.dev and Artificial Analysis.
 
 ## Overview
 
-- Models: 1364
-- Providers: 326
-- Provider quotes: 9768
-- Data synced: 2026-12-01
+- Models: 1386
+- Providers: 328
+- Provider quotes: 9891
+- Data synced: 2026-12-02
 
 ## About
 
@@ -23,10 +23,10 @@ Methodology:
 ## Data sources
 
 - Pricing & capabilities: models.dev (MIT licensed).
-- Official media generation pricing: vendor pricing pages (63 models, checked 2026-11-10).
+- Official media generation pricing: vendor pricing pages (97 models, checked 2026-12-02).
 - Quality, coding, agentic, speed & cost-per-task scores: Artificial Analysis.
 - Real-world usage (30-day tokens): OpenRouter.
-- Data is refreshed regularly (last sync 2026-12-01); prices are indicative — always confirm on each provider's official page.
+- Data is refreshed regularly (last sync 2026-12-02); prices are indicative — always confirm on each provider's official page.
 
 ## Key pages
 
@@ -68,62 +68,67 @@ Normalized data is published as free static JSON (CC BY 4.0, no key required):
 
 ## Popular models
 
-- [GLM-5.3](https://llmpricing.dev/m/zhipuai/glm-5.3/) — Z.AI (official), $1.40/$4.40 per 1M, 187 providers
+- [GLM-5.3](https://llmpricing.dev/m/zhipuai/glm-5.3/) — Z.AI (official), $1.40/$4.40 per 1M, 191 providers
 - [GLM-5.3-Flash](https://llmpricing.dev/m/zhipuai/glm-5.3-flash/) — Z.AI (official), $0.15/$0.50 per 1M, 180 providers
-- [DeepSeek V4.1 Flash 1017](https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017/) — DeepSeek (official), $0.15/$0.60 per 1M, 165 providers
-- [Kimi K3](https://llmpricing.dev/m/moonshotai/kimi-k3/) — Moonshot AI (official), $3.00/$15.00 per 1M, 134 providers
-- [DeepSeek V4.1 Flash](https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash/) — no official API price; lowest paid $0.04/$0.16 per 1M via Ezkielyna, 123 providers
-- [GLM-5.2](https://llmpricing.dev/m/zhipuai/glm-5.2/) — Z.AI (official), $1.40/$4.40 per 1M, 121 providers
-- [Kimi K3.1 Pro](https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro/) — Moonshot AI (official), $2.00/$10.00 per 1M, 110 providers
-- [GPT OSS 120B](https://llmpricing.dev/m/openai/gpt-oss-120b/) — no official API price; lowest paid $0.029/$0.145 per 1M via DevPass (LLM Gateway), 93 providers
-- [DeepSeek V4 Flash 0731](https://llmpricing.dev/m/deepseek/deepseek-v4-flash-0731/) — no official API price; lowest paid $0.04/$0.079 per 1M via SAGG, 84 providers
-- [Qwen3.8 27B](https://llmpricing.dev/m/alibaba/qwen3.8-27b/) — no official API price; lowest paid $0.045/$0.32 per 1M via engy, 84 providers
-- [GPT-5.6 Sol](https://llmpricing.dev/m/openai/gpt-5.6-sol/) — OpenAI (official), $5.00/$30.00 per 1M, 80 providers
+- [DeepSeek V4.1 Flash 1017](https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017/) — DeepSeek (official), $0.15/$0.60 per 1M, 169 providers
+- [Kimi K3](https://llmpricing.dev/m/moonshotai/kimi-k3/) — Moonshot AI (official), $3.00/$15.00 per 1M, 137 providers
+- [DeepSeek V4.1 Flash](https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash/) — no official API price; lowest paid $0.046/$0.086 per 1M via Kenari, 126 providers
+- [GLM-5.2](https://llmpricing.dev/m/zhipuai/glm-5.2/) — Z.AI (official), $1.40/$4.40 per 1M, 122 providers
+- [Kimi K3.1 Pro](https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro/) — Moonshot AI (official), $2.00/$10.00 per 1M, 105 providers
+- [GPT OSS 120B](https://llmpricing.dev/m/openai/gpt-oss-120b/) — no official API price; lowest paid $0.029/$0.145 per 1M via LLM Gateway, 93 providers
+- [DeepSeek V4 Flash 0731](https://llmpricing.dev/m/deepseek/deepseek-v4-flash-0731/) — no official API price; lowest paid $0.04/$0.079 per 1M via SAGG, 85 providers
+- [Qwen3.8 27B](https://llmpricing.dev/m/alibaba/qwen3.8-27b/) — no official API price; lowest paid $0.045/$0.32 per 1M via engy, 85 providers
+- [GPT-5.6 Sol](https://llmpricing.dev/m/openai/gpt-5.6-sol/) — OpenAI (official), $5.00/$30.00 per 1M, 82 providers
+- [Claude Opus 5.5](https://llmpricing.dev/m/anthropic/claude-opus-5-5/) — Anthropic (official), $4.00/$20.00 per 1M, 79 providers
 - [DeepSeek V4 Pro](https://llmpricing.dev/m/deepseek/deepseek-v4-pro/) — no official API price; lowest paid $0.348/$0.696 per 1M via routing.run, 79 providers
-- [Claude Opus 5.5](https://llmpricing.dev/m/anthropic/claude-opus-5-5/) — Anthropic (official), $4.00/$20.00 per 1M, 77 providers
-- [Claude Sonnet 5.5](https://llmpricing.dev/m/anthropic/claude-sonnet-5-5/) — Anthropic (official), $2.00/$10.00 per 1M, 75 providers
-- [GPT-5.6 Luna](https://llmpricing.dev/m/openai/gpt-5.6-luna/) — OpenAI (official), $0.20/$1.20 per 1M, 74 providers
-- [GPT-5.6 Terra](https://llmpricing.dev/m/openai/gpt-5.6-terra/) — OpenAI (official), $2.00/$12.00 per 1M, 71 providers
-- [GPT-6 Astra](https://llmpricing.dev/m/openai/gpt-6-astra/) — OpenAI (official), $10.00/$50.00 per 1M, 71 providers
-- [Claude Opus 4.8](https://llmpricing.dev/m/anthropic/claude-opus-4-8/) — Anthropic (official), $5.00/$25.00 per 1M, 70 providers
-- [Claude Sonnet 4.6](https://llmpricing.dev/m/anthropic/claude-sonnet-4-6/) — Anthropic (official), $3.00/$15.00 per 1M, 70 providers
+- [Claude Sonnet 5.5](https://llmpricing.dev/m/anthropic/claude-sonnet-5-5/) — Anthropic (official), $2.00/$10.00 per 1M, 76 providers
+- [GPT-5.6 Luna](https://llmpricing.dev/m/openai/gpt-5.6-luna/) — OpenAI (official), $0.20/$1.20 per 1M, 76 providers
+- [GPT-5.6 Terra](https://llmpricing.dev/m/openai/gpt-5.6-terra/) — OpenAI (official), $2.00/$12.00 per 1M, 73 providers
+- [GPT-6 Astra](https://llmpricing.dev/m/openai/gpt-6-astra/) — OpenAI (official), $10.00/$50.00 per 1M, 72 providers
+- [Claude Opus 4.8](https://llmpricing.dev/m/anthropic/claude-opus-4-8/) — Anthropic (official), $5.00/$25.00 per 1M, 72 providers
+- [GPT-6.1 Sol](https://llmpricing.dev/m/openai/gpt-6.1-sol/) — OpenAI (official), $2.00/$10.00 per 1M, 71 providers
+- [Claude Sonnet 4.6](https://llmpricing.dev/m/anthropic/claude-sonnet-4-6/) — Anthropic (official), $3.00/$15.00 per 1M, 71 providers
+- [Claude Sonnet 5](https://llmpricing.dev/m/anthropic/claude-sonnet-5/) — Anthropic (official), $2.00/$10.00 per 1M, 70 providers
+- [MiniMax-M3](https://llmpricing.dev/m/minimax/minimax-m3/) — MiniMax (minimax.io) (official), $0.30/$1.20 per 1M, 70 providers
+- [Claude Opus 5](https://llmpricing.dev/m/anthropic/claude-opus-5/) — Anthropic (official), $5.00/$25.00 per 1M, 69 providers
 - [DeepSeek V4 Pro 0813](https://llmpricing.dev/m/deepseek/deepseek-v4-pro-0813/) — DeepSeek (official), $0.66/$1.98 per 1M, 69 providers
-- [GPT-6.1 Sol](https://llmpricing.dev/m/openai/gpt-6.1-sol/) — OpenAI (official), $2.00/$10.00 per 1M, 69 providers
-- [Claude Sonnet 5](https://llmpricing.dev/m/anthropic/claude-sonnet-5/) — Anthropic (official), $2.00/$10.00 per 1M, 69 providers
-- [MiniMax-M3](https://llmpricing.dev/m/minimax/minimax-m3/) — MiniMax (minimax.io) (official), $0.30/$1.20 per 1M, 69 providers
-- [Claude Opus 5](https://llmpricing.dev/m/anthropic/claude-opus-5/) — Anthropic (official), $5.00/$25.00 per 1M, 67 providers
-- [GPT-6 Luna](https://llmpricing.dev/m/openai/gpt-6-luna/) — OpenAI (official), $0.10/$0.50 per 1M, 67 providers
+- [GPT-6 Luna](https://llmpricing.dev/m/openai/gpt-6-luna/) — OpenAI (official), $0.10/$0.50 per 1M, 69 providers
 - [Claude Opus 4.7](https://llmpricing.dev/m/anthropic/claude-opus-4-7/) — Anthropic (official), $5.00/$25.00 per 1M, 67 providers
-- [Claude Haiku 5.5](https://llmpricing.dev/m/anthropic/claude-haiku-5-5/) — Anthropic (official), $0.10/$0.50 per 1M, 64 providers
-- [DeepSeek V4 Flash](https://llmpricing.dev/m/deepseek/deepseek-v4-flash/) — no official API price; lowest paid $0.063/$0.125 per 1M via UnoRouter, 62 providers
-- [Gemma 4 31B IT](https://llmpricing.dev/m/google/gemma-4-31b-it/) — Google (official), $0/$0 per 1M, 62 providers
+- [Claude Haiku 5.5](https://llmpricing.dev/m/anthropic/claude-haiku-5-5/) — Anthropic (official), $0.10/$0.50 per 1M, 65 providers
+- [DeepSeek V4 Flash](https://llmpricing.dev/m/deepseek/deepseek-v4-flash/) — no official API price; lowest paid $0.063/$0.125 per 1M via UnoRouter, 64 providers
+- [Gemma 4 31B IT](https://llmpricing.dev/m/google/gemma-4-31b-it/) — Google (official), $0/$0 per 1M, 63 providers
+- [Claude Fable 5.1](https://llmpricing.dev/m/anthropic/claude-fable-5-1/) — Anthropic (official), $10.00/$50.00 per 1M, 62 providers
+- [Claude Fable 5](https://llmpricing.dev/m/anthropic/claude-fable-5/) — Anthropic (official), $10.00/$50.00 per 1M, 62 providers
 - [GPT-5.5](https://llmpricing.dev/m/openai/gpt-5.5/) — OpenAI (official), $5.00/$30.00 per 1M, 62 providers
-- [Claude Fable 5.1](https://llmpricing.dev/m/anthropic/claude-fable-5-1/) — Anthropic (official), $10.00/$50.00 per 1M, 61 providers
-- [Claude Fable 5](https://llmpricing.dev/m/anthropic/claude-fable-5/) — Anthropic (official), $10.00/$50.00 per 1M, 61 providers
+- [GPT-6 Sol](https://llmpricing.dev/m/openai/gpt-6-sol/) — OpenAI (official), $2.00/$10.00 per 1M, 61 providers
 - [Claude Opus 4.6](https://llmpricing.dev/m/anthropic/claude-opus-4-6/) — Anthropic (official), $5.00/$25.00 per 1M, 60 providers
-- [GPT-6 Sol](https://llmpricing.dev/m/openai/gpt-6-sol/) — OpenAI (official), $2.00/$10.00 per 1M, 59 providers
-- [MiniMax-M3.1-Flash](https://llmpricing.dev/m/minimax/minimax-m3.1-flash/) — MiniMax (minimax.io) (official), $0.15/$0.60 per 1M, 56 providers
+- [MiniMax-M3.1-Flash](https://llmpricing.dev/m/minimax/minimax-m3.1-flash/) — MiniMax (minimax.io) (official), $0.15/$0.60 per 1M, 58 providers
 - [Qwen3.6 35B-A3B](https://llmpricing.dev/m/alibaba/qwen3.6-35b-a3b/) — Alibaba (official), $0.375/$2.25 per 1M, 54 providers
+- [Qwen3.8 Max](https://llmpricing.dev/m/alibaba/qwen3.8-max/) — Alibaba (official), $2.00/$6.00 per 1M, 53 providers
 - [GPT-5.4](https://llmpricing.dev/m/openai/gpt-5.4/) — OpenAI (official), $2.50/$15.00 per 1M, 53 providers
-- [Qwen3.8 Max](https://llmpricing.dev/m/alibaba/qwen3.8-max/) — Alibaba (official), $2.00/$6.00 per 1M, 52 providers
+- [Gemini 3.8 Flash](https://llmpricing.dev/m/google/gemini-3.8-flash/) — Google (official), $0.75/$3.75 per 1M, 50 providers
 - [GLM-5.1](https://llmpricing.dev/m/zhipuai/glm-5.1/) — Z.AI (official), $1.40/$4.40 per 1M, 50 providers
-- [Gemini 3.8 Flash](https://llmpricing.dev/m/google/gemini-3.8-flash/) — Google (official), $0.75/$3.75 per 1M, 49 providers
 
 ## Official video generation pricing
 
 - [Gemini Omni 1.1 Flash](https://llmpricing.dev/m/google/gemini-omni-1.1-flash/) — Google Vertex AI, published tariff from $0.034 per second; conditions vary by resolution, audio and input media
-- [Gemini Omni Flash Preview](https://llmpricing.dev/m/google/gemini-omni-flash-preview/) — Google Vertex AI, published tariff from $0.034 per second; conditions vary by resolution, audio and input media
 - [Grok Imagine Video 1.5](https://llmpricing.dev/m/xai/grok-imagine-video-1.5/) — xAI, published tariff from $0.08 per second; conditions vary by resolution, audio and input media
 - [Grok Imagine Video 1.5 Lite](https://llmpricing.dev/m/xai/grok-imagine-video-1.5-lite/) — xAI, published tariff from $0.02 per second; conditions vary by resolution, audio and input media
 - [Seedance 2.0](https://llmpricing.dev/m/bytedance-seed/seedance-2.0/) — BytePlus ModelArk, published tariff from $2.40 per 1M video tokens; conditions vary by resolution, audio and input media
 - [MiniMax H3](https://llmpricing.dev/m/minimax/minimax-h3/) — MiniMax, published tariff from $0.08 per second; conditions vary by resolution, audio and input media
-- [Seedance 2.5](https://llmpricing.dev/m/bytedance-seed/seedance-2.5/) — BytePlus ModelArk, published tariff from $6.40 per 1M video tokens; conditions vary by resolution, audio and input media
+- [Seedance 2.5](https://llmpricing.dev/m/bytedance-seed/seedance-2.5/) — BytePlus ModelArk, published tariff from $2.90 per 1M video tokens; conditions vary by resolution, audio and input media
+- [Gemini Omni 1.2 Flash](https://llmpricing.dev/m/google/gemini-omni-1.2-flash/) — Google Vertex AI, published tariff from $0.023 per second; conditions vary by resolution, audio and input media
 - [HappyHorse 1.1 Image-to-Video](https://llmpricing.dev/m/misc/happyhorse-1.1-i2v/) — Alibaba Cloud Model Studio, published tariff from $0.07 per second; conditions vary by resolution, audio and input media
 - [HappyHorse 1.1 Reference-to-Video](https://llmpricing.dev/m/misc/happyhorse-1.1-r2v/) — Alibaba Cloud Model Studio, published tariff from $0.07 per second; conditions vary by resolution, audio and input media
 - [HappyHorse 1.1 Text-to-Video](https://llmpricing.dev/m/misc/happyhorse-1.1-t2v/) — Alibaba Cloud Model Studio, published tariff from $0.07 per second; conditions vary by resolution, audio and input media
 - [Flux 3](https://llmpricing.dev/m/bfl/flux-3-video/) — Black Forest Labs, published tariff from $0.06 per second; conditions vary by resolution, audio and input media
 - [Grok Imagine](https://llmpricing.dev/m/xai/grok-imagine-video/) — xAI, published tariff from $0.05 per second; conditions vary by resolution, audio and input media
 - [MiniMax H3 Max](https://llmpricing.dev/m/minimax/minimax-h3-max/) — MiniMax, published tariff from $0.05 per second; conditions vary by resolution, audio and input media
+- [Seedance 2.0 Fast](https://llmpricing.dev/m/bytedance/seedance-2.0-fast/) — BytePlus ModelArk, published tariff from $3.30 per 1M video tokens; conditions vary by resolution, audio and input media
+- [Seedance 2.0 Mini](https://llmpricing.dev/m/bytedance/seedance-2.0-mini/) — BytePlus ModelArk, published tariff from $2.10 per 1M video tokens; conditions vary by resolution, audio and input media
+- [Seedance v1.0 Pro](https://llmpricing.dev/m/bytedance/seedance-v1.0-pro/) — BytePlus ModelArk, published tariff from $2.50 per 1M video tokens; conditions vary by resolution, audio and input media
+- [Seedance v1.0 Pro Fast](https://llmpricing.dev/m/bytedance/seedance-v1.0-pro-fast/) — BytePlus ModelArk, published tariff from $1.00 per 1M video tokens; conditions vary by resolution, audio and input media
+- [Veo-3.1-Fast](https://llmpricing.dev/m/google/veo-3.1-fast/) — Google Vertex AI, published tariff from $0.08 per second; conditions vary by resolution, audio and input media
 - [Veo 3.1 Fast Generate](https://llmpricing.dev/m/google/veo-3.1-fast-generate-001/) — Google Vertex AI, published tariff from $0.08 per second; conditions vary by resolution, audio and input media
 - [Veo 3.1 Lite Generate](https://llmpricing.dev/m/google/veo-3.1-lite-generate-001/) — Google Vertex AI, published tariff from $0.03 per second; conditions vary by resolution, audio and input media
 - [Wan v2.5 Text-to-Video Preview](https://llmpricing.dev/m/alibaba/wan-v2.5-t2v-preview/) — Alibaba Cloud Model Studio, published tariff from $0.05 per second; conditions vary by resolution, audio and input media
@@ -136,6 +141,12 @@ Normalized data is published as free static JSON (CC BY 4.0, no key required):
 - [Wan v2.7 Text-to-Video](https://llmpricing.dev/m/alibaba/wan-v2.7-t2v/) — Alibaba Cloud Model Studio, published tariff from $0.10 per second; conditions vary by resolution, audio and input media
 - [Wan v3.0 Video](https://llmpricing.dev/m/alibaba/wan-v3.0-video/) — Alibaba Cloud Model Studio, published tariff from $0.05 per second; conditions vary by resolution, audio and input media
 - [Wan v3.0 Video Prime](https://llmpricing.dev/m/alibaba/wan-v3.0-video-prime/) — Alibaba Cloud Model Studio, published tariff from $0.068 per second; conditions vary by resolution, audio and input media
+- [Seedance 2.5 Flash](https://llmpricing.dev/m/bytedance-seed/seedance-2.5-flash/) — BytePlus ModelArk, published tariff from $4.30 per 1M video tokens; conditions vary by resolution, audio and input media
+- [MiniMax H3 Highspeed](https://llmpricing.dev/m/minimax/minimax-h3-highspeed/) — MiniMax, published tariff from $0.04 per second; conditions vary by resolution, audio and input media
+- [MiniMax H3 Lite](https://llmpricing.dev/m/minimax/minimax-h3-lite/) — MiniMax, published tariff from $0.025 per second; conditions vary by resolution, audio and input media
+- [MiniMax H3 Max Turbo](https://llmpricing.dev/m/minimax/minimax-h3-max-turbo/) — MiniMax, published tariff from $0.025 per second; conditions vary by resolution, audio and input media
+- [Runway Gen-4.5](https://llmpricing.dev/m/runwayml/runway-gen-4.5/) — Runway, published tariff from $0.12 per second; conditions vary by resolution, audio and input media
+- [Wan v2.7 Image-to-Video](https://llmpricing.dev/m/alibaba/wan-v2.7-i2v/) — Alibaba Cloud Model Studio, published tariff from $0.10 per second; conditions vary by resolution, audio and input media
 
 ## Official image generation pricing
 
@@ -160,6 +171,13 @@ Normalized data is published as free static JSON (CC BY 4.0, no key required):
 - [FLUX.2 [klein] 9B](https://llmpricing.dev/m/bfl/flux-2-klein-9b/) — Black Forest Labs, published tariff from $0.015 per image; size, quality and editing conditions may vary
 - [FLUX.2 [max]](https://llmpricing.dev/m/bfl/flux-2-max/) — Black Forest Labs, published tariff from $0.07 per image; size, quality and editing conditions may vary
 - [FLUX.2 [pro]](https://llmpricing.dev/m/bfl/flux-2-pro/) — Black Forest Labs, published tariff from $0.03 per image; size, quality and editing conditions may vary
+- [FLUX 3 Image](https://llmpricing.dev/m/bfl/flux-3-image/) — Black Forest Labs, published tariff from $0.041 per image; size, quality and editing conditions may vary
+- [FLUX 3 Image Klein](https://llmpricing.dev/m/bfl/flux-3-image-klein/) — Black Forest Labs, published tariff from $0.008 per image; size, quality and editing conditions may vary
+- [GPT Image 2.6 Flare](https://llmpricing.dev/m/openai/gpt-image-2-6-flare/) — OpenAI, published tariff from $30.00 per 1M image tokens; size, quality and editing conditions may vary
+- [GPT Image 2.6 Sunburst](https://llmpricing.dev/m/openai/gpt-image-2-6-sunburst/) — OpenAI, published tariff from $30.00 per 1M image tokens; size, quality and editing conditions may vary
+- [Ideogram-v2](https://llmpricing.dev/m/ideogramai/ideogram-v2/) — Ideogram, published tariff from $0.05 per image; size, quality and editing conditions may vary
+- [Ideogram-v2a](https://llmpricing.dev/m/ideogramai/ideogram-v2a/) — Ideogram, published tariff from $0.04 per image; size, quality and editing conditions may vary
+- [Ideogram-v2a-Turbo](https://llmpricing.dev/m/ideogramai/ideogram-v2a-turbo/) — Ideogram, published tariff from $0.025 per image; size, quality and editing conditions may vary
 - [Muse Image 1.0](https://llmpricing.dev/m/meta/muse-image-1.0/) — Meta Model API, published tariff from $0.01 per image; size, quality and editing conditions may vary
 - [Recraft V2](https://llmpricing.dev/m/recraft/recraft-v2/) — Recraft, published tariff from $0.022 per image; size, quality and editing conditions may vary
 - [Recraft V3](https://llmpricing.dev/m/recraft/recraft-v3/) — Recraft, published tariff from $0.04 per image; size, quality and editing conditions may vary
@@ -170,4 +188,23 @@ Normalized data is published as free static JSON (CC BY 4.0, no key required):
 - [Recraft V4.1 Utility](https://llmpricing.dev/m/recraft/recraft-v4.1-utility/) — Recraft, published tariff from $0.035 per image; size, quality and editing conditions may vary
 - [Recraft V4.1 Utility Pro](https://llmpricing.dev/m/recraft/recraft-v4.1-utility-pro/) — Recraft, published tariff from $0.21 per image; size, quality and editing conditions may vary
 - [Recraft V4 Pro](https://llmpricing.dev/m/recraft/recraft-v4-pro/) — Recraft, published tariff from $0.25 per image; size, quality and editing conditions may vary
+- [Seedream 4.0](https://llmpricing.dev/m/bytedance/seedream-4.0/) — BytePlus ModelArk, published tariff from $0.03 per image; size, quality and editing conditions may vary
+- [Seedream 4.5](https://llmpricing.dev/m/bytedance/seedream-4.5/) — BytePlus ModelArk, published tariff from $0.04 per image; size, quality and editing conditions may vary
+- [Seedream 5.0 Lite](https://llmpricing.dev/m/bytedance/seedream-5.0-lite/) — BytePlus ModelArk, published tariff from $0.035 per image; size, quality and editing conditions may vary
+- [Seedream 5.0 Pro](https://llmpricing.dev/m/bytedance/seedream-5.0-pro/) — BytePlus ModelArk, published tariff from $0.022 per image; size, quality and editing conditions may vary
 - [Stable Diffusion 3.5 Large](https://llmpricing.dev/m/stabilityai/stable-diffusion-3.5-large/) — Stability AI, published tariff from $0.065 per image; size, quality and editing conditions may vary
+- [StableDiffusionXL](https://llmpricing.dev/m/stabilityai/stablediffusionxl/) — Stability AI, published tariff from $0.009 per image; size, quality and editing conditions may vary
+- [Seedream 5.5](https://llmpricing.dev/m/bytedance/seedream-5.5/) — BytePlus ModelArk, published tariff from $0.02 per image; size, quality and editing conditions may vary
+- [Seedream 5.0 Flash](https://llmpricing.dev/m/bytedance/seedream-5.0-flash/) — BytePlus ModelArk, published tariff from $0.018 per image; size, quality and editing conditions may vary
+- [Qwen Image 3.0](https://llmpricing.dev/m/alibaba/qwen-image-3.0/) — Alibaba Cloud Model Studio, published tariff from $0.03 per image; size, quality and editing conditions may vary
+- [Qwen Image 3.0 Pro](https://llmpricing.dev/m/alibaba/qwen-image-3.0-pro/) — Alibaba Cloud Model Studio, published tariff from $0.04 per image; size, quality and editing conditions may vary
+- [Qwen Image 2.1 Pro](https://llmpricing.dev/m/alibaba/qwen-image-2.1-pro/) — Alibaba Cloud Model Studio, published tariff from $0.04 per image; size, quality and editing conditions may vary
+- [Qwen Image 2.1 Turbo](https://llmpricing.dev/m/alibaba/qwen-image-2.1-turbo/) — Alibaba Cloud Model Studio, published tariff from $0.016 per image; size, quality and editing conditions may vary
+- [MiniMax H3 Image](https://llmpricing.dev/m/minimax/minimax-h3-image/) — MiniMax, published tariff from $3.80 per 1M image tokens; size, quality and editing conditions may vary
+- [MiniMax H3 Image Highspeed](https://llmpricing.dev/m/minimax/minimax-h3-image-highspeed/) — MiniMax, published tariff from $7.60 per 1M image tokens; size, quality and editing conditions may vary
+- [GLM-Image](https://llmpricing.dev/m/zhipuai/glm-image/) — Z.AI, published tariff from $0.015 per image; size, quality and editing conditions may vary
+- [Stable Image Ultra](https://llmpricing.dev/m/stabilityai/stable-image-ultra/) — Stability AI, published tariff from $0.08 per image; size, quality and editing conditions may vary
+- [Stable Image Core](https://llmpricing.dev/m/stabilityai/stable-image-core/) — Stability AI, published tariff from $0.03 per image; size, quality and editing conditions may vary
+- [Stable Diffusion 3.5 Large Turbo](https://llmpricing.dev/m/stabilityai/stable-diffusion-3.5-large-turbo/) — Stability AI, published tariff from $0.04 per image; size, quality and editing conditions may vary
+- [Stable Diffusion 3.5 Medium](https://llmpricing.dev/m/stabilityai/stable-diffusion-3.5-medium/) — Stability AI, published tariff from $0.035 per image; size, quality and editing conditions may vary
+- [Stable Diffusion 3.5 Flash](https://llmpricing.dev/m/stabilityai/stable-diffusion-3.5-flash/) — Stability AI, published tariff from $0.025 per image; size, quality and editing conditions may vary
