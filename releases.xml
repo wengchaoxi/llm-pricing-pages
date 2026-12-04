@@ -6,7 +6,31 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 23:52:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:51:31 GMT</lastBuildDate>
+    <item>
+      <title>GLM 5.2 TEE H200</title>
+      <link>https://llmpricing.dev/m/zhipuai/glm-5.2-tee-h200/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.2-tee-h200/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>MiniMax-M4</title>
+      <link>https://llmpricing.dev/m/minimax/minimax-m4/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/minimax/minimax-m4/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Flint v1.1</title>
+      <link>https://llmpricing.dev/m/recursive/flint-v1.1/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/recursive/flint-v1.1/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Recursive: Flint 1.1 (free)</title>
+      <link>https://llmpricing.dev/m/recursive/flint-v1.1-free/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/recursive/flint-v1.1-free/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>SubQ Savant 1.4</title>
       <link>https://llmpricing.dev/m/subquadratic/subq-savant-1.4/</link>
@@ -152,7 +176,25 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Solar Mini 4.5 Preview</title>
+      <title>Hy-MT3-1.8B</title>
+      <link>https://llmpricing.dev/m/tencent/hy-mt3-1.8b/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/tencent/hy-mt3-1.8b/</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hy-MT3-30B-A3B</title>
+      <link>https://llmpricing.dev/m/tencent/hy-mt3-30b-a3b/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/tencent/hy-mt3-30b-a3b/</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hy-MT3-7B</title>
+      <link>https://llmpricing.dev/m/tencent/hy-mt3-7b/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/tencent/hy-mt3-7b/</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Solar Mini 4.5 (Preview)</title>
       <link>https://llmpricing.dev/m/upstage/solar-mini-4-5/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/upstage/solar-mini-4-5/</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
@@ -264,48 +306,6 @@
       <link>https://llmpricing.dev/m/misc/tidepool-alpha-free/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/misc/tidepool-alpha-free/</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Clover 2</title>
-      <link>https://llmpricing.dev/m/kitani/clover-2/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/kitani/clover-2/</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Clover 2 Thinking</title>
-      <link>https://llmpricing.dev/m/kitani/clover-2-thinking/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/kitani/clover-2-thinking/</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GPT-6.2 Astra</title>
-      <link>https://llmpricing.dev/m/openai/gpt-6.2-astra/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/openai/gpt-6.2-astra/</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GPT-6.2 Astra Pro</title>
-      <link>https://llmpricing.dev/m/openai/openai-gpt-62-astra-pro/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/openai/openai-gpt-62-astra-pro/</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GPT-6.2 Sol</title>
-      <link>https://llmpricing.dev/m/openai/gpt-6.2-sol/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/openai/gpt-6.2-sol/</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GPT-6.2 Sol Pro</title>
-      <link>https://llmpricing.dev/m/openai/openai-gpt-62-sol-pro/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/openai/openai-gpt-62-sol-pro/</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>MAI Code 2</title>
-      <link>https://llmpricing.dev/m/microsoft/mai-code-2/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/microsoft/mai-code-2/</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
