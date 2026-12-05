@@ -6,11 +6,47 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 02:51:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:10:23 GMT</lastBuildDate>
     <item>
-      <title>GLM 5.2 TEE H200</title>
-      <link>https://llmpricing.dev/m/zhipuai/glm-5.2-tee-h200/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.2-tee-h200/</guid>
+      <title>Kimi K3.1 Pro Uncensored (Astorias)</title>
+      <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-uncensored/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-uncensored/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Qwen4 35B A3B Uncensored</title>
+      <link>https://llmpricing.dev/m/alibaba/qwen4-35b-a3b-uncensored/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/alibaba/qwen4-35b-a3b-uncensored/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Qwen4 35B-A3B</title>
+      <link>https://llmpricing.dev/m/alibaba/qwen4-35b-a3b/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/alibaba/qwen4-35b-a3b/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sillying Beta</title>
+      <link>https://llmpricing.dev/m/arnict/sillying-beta/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/arnict/sillying-beta/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sillying Beta Thinking</title>
+      <link>https://llmpricing.dev/m/arnict/sillying-beta-thinking/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/arnict/sillying-beta-thinking/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tinsel Alpha</title>
+      <link>https://llmpricing.dev/m/stealth/tinsel-alpha/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/stealth/tinsel-alpha/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tinsel Alpha Free</title>
+      <link>https://llmpricing.dev/m/misc/tinsel-alpha-free/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/misc/tinsel-alpha-free/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -20,15 +56,21 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Flint 1.1 (free)</title>
+      <link>https://llmpricing.dev/m/recursive/flint-v1.1-free/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/recursive/flint-v1.1-free/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Flint v1.1</title>
       <link>https://llmpricing.dev/m/recursive/flint-v1.1/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/recursive/flint-v1.1/</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Recursive: Flint 1.1 (free)</title>
-      <link>https://llmpricing.dev/m/recursive/flint-v1.1-free/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/recursive/flint-v1.1-free/</guid>
+      <title>Ling 3.1 Flash Uncensored (Lyber)</title>
+      <link>https://llmpricing.dev/m/lyber/ling-3.1-flash-abliterated/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/lyber/ling-3.1-flash-abliterated/</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -134,7 +176,7 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>inclusionAI: Ling 3.2 Air</title>
+      <title>Ling 3.2 Air</title>
       <link>https://llmpricing.dev/m/inclusionai/ling-3.2-air/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/inclusionai/ling-3.2-air/</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
@@ -194,7 +236,7 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Solar Mini 4.5 (Preview)</title>
+      <title>Solar Mini 4.5</title>
       <link>https://llmpricing.dev/m/upstage/solar-mini-4-5/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/upstage/solar-mini-4-5/</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
@@ -263,48 +305,6 @@
       <title>DeepSeek V4.1 Flash 1017 Abliterated CSF (jcartu)</title>
       <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-abliterated-lossless-csf/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-abliterated-lossless-csf/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Gemini 4 Neon</title>
-      <link>https://llmpricing.dev/m/google/gemini-4-neon/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/google/gemini-4-neon/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Olala-v1.0-translate</title>
-      <link>https://llmpricing.dev/m/misc/olala-v1.0-translate/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/misc/olala-v1.0-translate/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>OrcaCyber GLM 5.3</title>
-      <link>https://llmpricing.dev/m/zhipuai/orcacyber-glm-5.3/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/orcacyber-glm-5.3/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>OrcaCyber Hy4</title>
-      <link>https://llmpricing.dev/m/orca/orcacyber-hy4/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/orca/orcacyber-hy4/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>OrcaCyber Ultra 1.0</title>
-      <link>https://llmpricing.dev/m/orca/orcacyber-ultra-1.0/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/orca/orcacyber-ultra-1.0/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>OrcaCyber Zero 1.0</title>
-      <link>https://llmpricing.dev/m/orca/orcacyber-zero-1.0/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/orca/orcacyber-zero-1.0/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tidepool Alpha Free</title>
-      <link>https://llmpricing.dev/m/misc/tidepool-alpha-free/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/misc/tidepool-alpha-free/</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
