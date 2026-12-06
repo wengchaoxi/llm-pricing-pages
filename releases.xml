@@ -6,11 +6,41 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:10:23 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:52:22 GMT</lastBuildDate>
+    <item>
+      <title>Amazon Ergo Abliterated</title>
+      <link>https://llmpricing.dev/m/misc/ergo-1.0-abliterated/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/misc/ergo-1.0-abliterated/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon Ergo Abliterated (morph)</title>
+      <link>https://llmpricing.dev/m/morph/ergo-1.0-abliterated/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/morph/ergo-1.0-abliterated/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DeepSeek V4.1 Flash Abliterated</title>
+      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-abliterated/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-abliterated/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kimi K3.1 Pro Abliterated</title>
+      <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-abliterated/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-abliterated/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Kimi K3.1 Pro Uncensored (Astorias)</title>
       <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-uncensored/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-uncensored/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Qwen4 35B A3B Abliterated</title>
+      <link>https://llmpricing.dev/m/alibaba/qwen4-35b-a3b-abliterated/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/alibaba/qwen4-35b-a3b-abliterated/</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -53,6 +83,12 @@
       <title>MiniMax-M4</title>
       <link>https://llmpricing.dev/m/minimax/minimax-m4/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/minimax/minimax-m4/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>OrcaCyber Ergo 1.0</title>
+      <link>https://llmpricing.dev/m/orca/orcacyber-ergo-1.0/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/orca/orcacyber-ergo-1.0/</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -270,42 +306,6 @@
       <link>https://llmpricing.dev/m/orca/orcacyber-ling-3.2-flash/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/orca/orcacyber-ling-3.2-flash/</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>OrcaCyber Step 5 Preview</title>
-      <link>https://llmpricing.dev/m/stepfun/orcacyber-step-5-preview/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/stepfun/orcacyber-step-5-preview/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Inkling 2 Mini</title>
-      <link>https://llmpricing.dev/m/thinkingmachines/inkling-2-mini/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/thinkingmachines/inkling-2-mini/</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Kimi K3.1 Pro Prime</title>
-      <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-prime/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-prime/</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>LingSante 3.1 Air VL</title>
-      <link>https://llmpricing.dev/m/inclusionai/lingsante-3.1-air-vl/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/inclusionai/lingsante-3.1-air-vl/</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DaisyRose-27B</title>
-      <link>https://llmpricing.dev/m/radixark/daisyrose-27b/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/radixark/daisyrose-27b/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DeepSeek V4.1 Flash 1017 Abliterated CSF (jcartu)</title>
-      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-abliterated-lossless-csf/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-abliterated-lossless-csf/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
