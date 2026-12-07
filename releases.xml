@@ -6,7 +6,13 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:52:22 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:59:28 GMT</lastBuildDate>
+    <item>
+      <title>Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)</title>
+      <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-uncensored-non-zdr/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-uncensored-non-zdr/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Amazon Ergo Abliterated</title>
       <link>https://llmpricing.dev/m/misc/ergo-1.0-abliterated/</link>
@@ -78,6 +84,12 @@
       <link>https://llmpricing.dev/m/misc/tinsel-alpha-free/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/misc/tinsel-alpha-free/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DeepSeek V4.1 Flash 1017 Ultrafast</title>
+      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>MiniMax-M4</title>
@@ -293,18 +305,6 @@
       <title>OrcaCyber Hy4 Flash</title>
       <link>https://llmpricing.dev/m/orca/orcacyber-hy4-flash/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/orca/orcacyber-hy4-flash/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>OrcaCyber Inkling 2 Mini</title>
-      <link>https://llmpricing.dev/m/orca/orcacyber-inkling-2-mini/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/orca/orcacyber-inkling-2-mini/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>OrcaCyber Ling 3.2 Flash</title>
-      <link>https://llmpricing.dev/m/orca/orcacyber-ling-3.2-flash/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/orca/orcacyber-ling-3.2-flash/</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
