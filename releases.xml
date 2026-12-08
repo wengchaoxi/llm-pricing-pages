@@ -6,7 +6,43 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:59:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:49:43 GMT</lastBuildDate>
+    <item>
+      <title>Gemma 4 26B Uncensored (RouterHub)</title>
+      <link>https://llmpricing.dev/m/google/gemma-4-26b-uncensored/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/google/gemma-4-26b-uncensored/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>GLM 5.3 Flash Uncensored Roleplay (RouterHub)</title>
+      <link>https://llmpricing.dev/m/zhipuai/glm-5.3-flash-uncensored-roleplay/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.3-flash-uncensored-roleplay/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Qwen4 35B A3B Uncensored Fast by Heabsy</title>
+      <link>https://llmpricing.dev/m/heabsy/qwen4-35b-a3b-unc-fast/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/heabsy/qwen4-35b-a3b-unc-fast/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Qwen4 35B A3B Uncensored TEE</title>
+      <link>https://llmpricing.dev/m/tee/qwen4-35b-a3b-uncensored/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/tee/qwen4-35b-a3b-uncensored/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Qwen4 Abliterated (RouterHub)</title>
+      <link>https://llmpricing.dev/m/routerhub/qwen4-abliterated/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/routerhub/qwen4-abliterated/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Qwen4 Uncensored Roleplay (RouterHub)</title>
+      <link>https://llmpricing.dev/m/routerhub/qwen4-uncensored-roleplay/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/routerhub/qwen4-uncensored-roleplay/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)</title>
       <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-uncensored-non-zdr/</link>
@@ -62,18 +98,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Sillying Beta</title>
-      <link>https://llmpricing.dev/m/arnict/sillying-beta/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/arnict/sillying-beta/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Sillying Beta Thinking</title>
-      <link>https://llmpricing.dev/m/arnict/sillying-beta-thinking/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/arnict/sillying-beta-thinking/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Tinsel Alpha</title>
       <link>https://llmpricing.dev/m/stealth/tinsel-alpha/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/stealth/tinsel-alpha/</guid>
@@ -104,6 +128,12 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Solar Mini 4.5</title>
+      <link>https://llmpricing.dev/m/upstage/solar-mini-4-5/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/upstage/solar-mini-4-5/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Flint 1.1 (free)</title>
       <link>https://llmpricing.dev/m/recursive/flint-v1.1-free/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/recursive/flint-v1.1-free/</guid>
@@ -128,6 +158,12 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Amazon Ergo (TEE)</title>
+      <link>https://llmpricing.dev/m/amazon/ergo-1.0-tee/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/amazon/ergo-1.0-tee/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Beam 1.0 Contributor</title>
       <link>https://llmpricing.dev/m/reflection/beam-contributor/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/reflection/beam-contributor/</guid>
@@ -146,19 +182,13 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Inkling 2 Mini Uncensored TEE</title>
-      <link>https://llmpricing.dev/m/tee/inkling-2-mini-uncensored/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/tee/inkling-2-mini-uncensored/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Qwen3.8 27B Uncensored FP8 TEE</title>
       <link>https://llmpricing.dev/m/tee/qwen3.8-27b-uncensored-fp8/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/tee/qwen3.8-27b-uncensored-fp8/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>ScaleDown: Toolcall</title>
+      <title>ScaleDown Toolcall</title>
       <link>https://llmpricing.dev/m/scaledown/toolcall/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
@@ -230,12 +260,6 @@
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Solar Mini 4.5 Preview Thinking</title>
-      <link>https://llmpricing.dev/m/upstage/solar-mini-4-5-thinking/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/upstage/solar-mini-4-5-thinking/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Solar Pro 4 Contributor Thinking</title>
       <link>https://llmpricing.dev/m/upstage/solar-pro-4-contributor-thinking/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/upstage/solar-pro-4-contributor-thinking/</guid>
@@ -282,30 +306,6 @@
       <link>https://llmpricing.dev/m/tencent/hy-mt3-7b/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/tencent/hy-mt3-7b/</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Solar Mini 4.5</title>
-      <link>https://llmpricing.dev/m/upstage/solar-mini-4-5/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/upstage/solar-mini-4-5/</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Solar Pro 4 Contributor</title>
-      <link>https://llmpricing.dev/m/upstage/solar-pro-4-contributor/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/upstage/solar-pro-4-contributor/</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GLM-5.4</title>
-      <link>https://llmpricing.dev/m/zhipuai/glm-5.4/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.4/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>OrcaCyber Hy4 Flash</title>
-      <link>https://llmpricing.dev/m/orca/orcacyber-hy4-flash/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/orca/orcacyber-hy4-flash/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
