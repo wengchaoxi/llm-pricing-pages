@@ -6,11 +6,17 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:24:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:15:27 GMT</lastBuildDate>
     <item>
       <title>GLM 5.3 Flash Cybersecurity</title>
       <link>https://llmpricing.dev/m/zhipuai/glm-5.3-flash-cybersecurity/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.3-flash-cybersecurity/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kimi K3.1 Pro Cyber</title>
+      <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-cyber/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-cyber/</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -26,6 +32,12 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>OrcaCyber Qwen4 35B A3B</title>
+      <link>https://llmpricing.dev/m/orca/orcacyber-qwen4-35b-a3b/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/orca/orcacyber-qwen4-35b-a3b/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Gemma 4 26B Uncensored (RouterHub)</title>
       <link>https://llmpricing.dev/m/google/gemma-4-26b-uncensored/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/google/gemma-4-26b-uncensored/</guid>
@@ -35,12 +47,6 @@
       <title>GLM 5.3 Flash Uncensored Roleplay (RouterHub)</title>
       <link>https://llmpricing.dev/m/zhipuai/glm-5.3-flash-uncensored-roleplay/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.3-flash-uncensored-roleplay/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Qwen4 35B A3B Uncensored Fast by Heabsy</title>
-      <link>https://llmpricing.dev/m/heabsy/qwen4-35b-a3b-unc-fast/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/heabsy/qwen4-35b-a3b-unc-fast/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -122,6 +128,12 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>DeepSeek V4.1 Flash 1017 Ultrafast</title>
+      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>MiniMax-M4</title>
       <link>https://llmpricing.dev/m/minimax/minimax-m4/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/minimax/minimax-m4/</guid>
@@ -176,19 +188,13 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Gemma 4 31B Heretic TEE</title>
-      <link>https://llmpricing.dev/m/google/gemma4-31b-heretic/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/google/gemma4-31b-heretic/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Qwen3.8 27B Uncensored FP8 TEE</title>
       <link>https://llmpricing.dev/m/tee/qwen3.8-27b-uncensored-fp8/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/tee/qwen3.8-27b-uncensored-fp8/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>ScaleDown: Toolcall</title>
+      <title>ScaleDown Toolcall</title>
       <link>https://llmpricing.dev/m/scaledown/toolcall/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
@@ -299,12 +305,6 @@
       <title>Hy-MT3-30B-A3B</title>
       <link>https://llmpricing.dev/m/tencent/hy-mt3-30b-a3b/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/tencent/hy-mt3-30b-a3b/</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Hy-MT3-7B</title>
-      <link>https://llmpricing.dev/m/tencent/hy-mt3-7b/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/tencent/hy-mt3-7b/</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
