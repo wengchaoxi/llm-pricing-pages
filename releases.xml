@@ -6,7 +6,25 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:49:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:24:21 GMT</lastBuildDate>
+    <item>
+      <title>GLM 5.3 Flash Cybersecurity</title>
+      <link>https://llmpricing.dev/m/zhipuai/glm-5.3-flash-cybersecurity/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.3-flash-cybersecurity/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ling 3.2 Flash Uncensored (Lyber)</title>
+      <link>https://llmpricing.dev/m/lyber/ling-3.2-flash-abliterated/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/lyber/ling-3.2-flash-abliterated/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Muse Ember 1.1</title>
+      <link>https://llmpricing.dev/m/meta/muse-ember-1.1/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/meta/muse-ember-1.1/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Gemma 4 26B Uncensored (RouterHub)</title>
       <link>https://llmpricing.dev/m/google/gemma-4-26b-uncensored/</link>
@@ -98,22 +116,10 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Tinsel Alpha</title>
-      <link>https://llmpricing.dev/m/stealth/tinsel-alpha/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/stealth/tinsel-alpha/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Tinsel Alpha Free</title>
       <link>https://llmpricing.dev/m/misc/tinsel-alpha-free/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/misc/tinsel-alpha-free/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DeepSeek V4.1 Flash 1017 Ultrafast</title>
-      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>MiniMax-M4</title>
@@ -158,12 +164,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon Ergo (TEE)</title>
-      <link>https://llmpricing.dev/m/amazon/ergo-1.0-tee/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/amazon/ergo-1.0-tee/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Beam 1.0 Contributor</title>
       <link>https://llmpricing.dev/m/reflection/beam-contributor/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/reflection/beam-contributor/</guid>
@@ -188,7 +188,7 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>ScaleDown Toolcall</title>
+      <title>ScaleDown: Toolcall</title>
       <link>https://llmpricing.dev/m/scaledown/toolcall/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
