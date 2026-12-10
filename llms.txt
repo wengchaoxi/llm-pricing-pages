@@ -6,7 +6,7 @@
 
 - Models: 1412
 - Providers: 331
-- Provider quotes: 10141
+- Provider quotes: 10143
 - Data synced: 2026-12-10
 
 ## About
@@ -23,7 +23,7 @@ Methodology:
 ## Data sources
 
 - Pricing & capabilities: models.dev (MIT licensed).
-- Official media generation pricing: vendor pricing pages (99 models, checked 2026-12-10).
+- Official media generation pricing: vendor pricing pages (101 models, checked 2026-12-10).
 - Quality, coding, agentic, speed & cost-per-task scores: Artificial Analysis.
 - Real-world usage (30-day tokens): OpenRouter.
 - Data is refreshed regularly (last sync 2026-12-10); prices are indicative — always confirm on each provider's official page.
@@ -51,6 +51,10 @@ Methodology:
 
 News and explainers on popular AI models and agent tools: what launched, which plans include it and what it costs. Plan prices and model rates are read from this site's data.
 
+- [AI cost calculator: estimate text (LLM), image and video generation cost](https://llmpricing.dev/en/articles/ai-cost-calculator/): One cost calculator for text, image and video models: which page covers what, the cache-aware text formula, the conversation mode, Artificial Analysis blended price and cost per task, image and video price lists, and the cross-tokenizer counter.
+- [AI subscription or API? Compare ChatGPT, Claude, Gemini and coding plans](https://llmpricing.dev/en/articles/ai-subscription-comparison/): What the subscription catalog and the subscription-versus-API calculator show, how a plan's quota is turned into monthly model calls, how the break-even is worked out, and why most plans are listed without a verdict.
+- [How to compare AI models by price, context window and benchmarks](https://llmpricing.dev/en/articles/ai-model-comparison-tool/): What the model comparison page shows, how to add models and share a comparison, how to read the radar charts and the official versus lowest-channel cost ranking, and which values can be missing.
+- [How to connect Claude Code, Codex CLI and other terminal agents to your own API key](https://llmpricing.dev/en/articles/agent-tool-setup-guides/): Which terminal coding agents the setup guides cover, which API protocol each speaks, and the variable or config file that sets the key, base URL and model for each.
 - [Meta Muse pricing: Free, Power and Maximum plans compared](https://llmpricing.dev/en/articles/meta-muse-pricing/): What each Muse plan costs, what the weekly allowance and daily phone calls are, how the app price differs from the Muse Spark API price, and how the plan fees line up with other consumer AI subscriptions.
 - [What is HappyWan? Alibaba's 45-second AI video model explained](https://llmpricing.dev/en/articles/what-is-happywan/): Alibaba's successor to Wan 3.0 and HappyHorse. What it takes in, how a request works, what happywan and happywan-prime cost per second, and which claims are Alibaba's own.
 - [What are DeepSeek Uncensored models?](https://llmpricing.dev/en/articles/deepseek-uncensored-models/): A comparison of a 510 GB DeepSeek weight edit and a compact Qwen student model: lineage, refusal tests, hosted prices, local hardware and evidence limits.
@@ -75,7 +79,7 @@ Normalized data is published as free static JSON (CC BY 4.0, no key required):
 
 - [GLM-5.3](https://llmpricing.dev/m/zhipuai/glm-5.3/) — Z.AI (official), $1.40/$4.40 per 1M, 197 providers
 - [GLM-5.3-Flash](https://llmpricing.dev/m/zhipuai/glm-5.3-flash/) — Z.AI (official), $0.15/$0.50 per 1M, 182 providers
-- [DeepSeek V4.1 Flash 1017](https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017/) — DeepSeek (official), $0.15/$0.60 per 1M, 175 providers
+- [DeepSeek V4.1 Flash 1017](https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017/) — DeepSeek (official), $0.15/$0.60 per 1M, 176 providers
 - [Kimi K3](https://llmpricing.dev/m/moonshotai/kimi-k3/) — Moonshot AI (official), $3.00/$15.00 per 1M, 142 providers
 - [DeepSeek V4.1 Flash](https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash/) — no official API price; lowest paid $0.04/$0.16 per 1M via Ezkielyna, 133 providers
 - [GLM-5.2](https://llmpricing.dev/m/zhipuai/glm-5.2/) — Z.AI (official), $1.40/$4.40 per 1M, 124 providers
@@ -126,6 +130,7 @@ Normalized data is published as free static JSON (CC BY 4.0, no key required):
 - [HappyHorse 1.1 Image-to-Video](https://llmpricing.dev/m/misc/happyhorse-1.1-i2v/) — Alibaba Cloud Model Studio, published tariff from $0.07 per second; conditions vary by resolution, audio and input media
 - [HappyHorse 1.1 Reference-to-Video](https://llmpricing.dev/m/misc/happyhorse-1.1-r2v/) — Alibaba Cloud Model Studio, published tariff from $0.07 per second; conditions vary by resolution, audio and input media
 - [HappyHorse 1.1 Text-to-Video](https://llmpricing.dev/m/misc/happyhorse-1.1-t2v/) — Alibaba Cloud Model Studio, published tariff from $0.07 per second; conditions vary by resolution, audio and input media
+- [Veo-3.1](https://llmpricing.dev/m/google/veo-3.1/) — Google Vertex AI, published tariff from $0.20 per second; conditions vary by resolution, audio and input media
 - [Flux 3](https://llmpricing.dev/m/bfl/flux-3-video/) — Black Forest Labs, published tariff from $0.06 per second; conditions vary by resolution, audio and input media
 - [Grok Imagine](https://llmpricing.dev/m/xai/grok-imagine-video/) — xAI, published tariff from $0.05 per second; conditions vary by resolution, audio and input media
 - [MiniMax H3 Max](https://llmpricing.dev/m/minimax/minimax-h3-max/) — MiniMax, published tariff from $0.05 per second; conditions vary by resolution, audio and input media
@@ -165,6 +170,7 @@ Normalized data is published as free static JSON (CC BY 4.0, no key required):
 - [GPT Image 2.5 Sunburst](https://llmpricing.dev/m/openai/gpt-image-2.5-sunburst/) — OpenAI, published tariff from $30.00 per 1M image tokens; size, quality and editing conditions may vary
 - [Grok Imagine Image](https://llmpricing.dev/m/xai/grok-imagine-image/) — xAI, published tariff from $0.02 per image; size, quality and editing conditions may vary
 - [Grok Imagine Image 2.0](https://llmpricing.dev/m/xai/grok-imagine-image-2.0/) — xAI, published tariff from $0.04 per image; size, quality and editing conditions may vary
+- [FLUX.2 Klein 4B](https://llmpricing.dev/m/black-forest-labs/flux.2-klein-4b/) — Black Forest Labs, published tariff from $0.014 per image; size, quality and editing conditions may vary
 - [Qwen Image 2.0](https://llmpricing.dev/m/alibaba/qwen-image-2.0/) — Alibaba Cloud Model Studio, published tariff from $0.035 per image; size, quality and editing conditions may vary
 - [Qwen Image 2.0 Pro](https://llmpricing.dev/m/alibaba/qwen-image-2.0-pro/) — Alibaba Cloud Model Studio, published tariff from $0.075 per image; size, quality and editing conditions may vary
 - [Wan2.7 Image](https://llmpricing.dev/m/misc/wan2.7-image/) — Alibaba Cloud Model Studio, published tariff from $0.03 per image; size, quality and editing conditions may vary
