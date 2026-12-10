@@ -6,7 +6,7 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:19:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:15:08 GMT</lastBuildDate>
     <item>
       <title>Qwen4 35B A3B Heretic (Creekside)</title>
       <link>https://llmpricing.dev/m/creekside/qwen4-35b-a3b-uncensored/</link>
@@ -194,7 +194,7 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>ScaleDown: Toolcall</title>
+      <title>ScaleDown Toolcall</title>
       <link>https://llmpricing.dev/m/scaledown/toolcall/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
