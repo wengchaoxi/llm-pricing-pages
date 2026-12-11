@@ -6,7 +6,7 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:22:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:15:12 GMT</lastBuildDate>
     <item>
       <title>Ergo Abliterated</title>
       <link>https://llmpricing.dev/m/lyber/ergo-abliterated/</link>
@@ -24,12 +24,6 @@
       <link>https://llmpricing.dev/m/creekside/qwen4-35b-a3b-uncensored/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/creekside/qwen4-35b-a3b-uncensored/</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GLM 5.3 Flash Cybersecurity</title>
-      <link>https://llmpricing.dev/m/zhipuai/glm-5.3-flash-cybersecurity/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.3-flash-cybersecurity/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Kimi K3.1 Pro Cyber</title>
@@ -212,7 +206,7 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>ScaleDown: Toolcall</title>
+      <title>ScaleDown Toolcall</title>
       <link>https://llmpricing.dev/m/scaledown/toolcall/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
@@ -278,12 +272,6 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Ling 3.2 Air</title>
-      <link>https://llmpricing.dev/m/inclusionai/ling-3.2-air/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/inclusionai/ling-3.2-air/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Solar Pro 4 Contributor Thinking</title>
       <link>https://llmpricing.dev/m/upstage/solar-pro-4-contributor-thinking/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/upstage/solar-pro-4-contributor-thinking/</guid>
@@ -305,6 +293,18 @@
       <title>GPT-6.2 Astra Healthcare</title>
       <link>https://llmpricing.dev/m/openai/gpt-6.2-astra-healthcare/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/openai/gpt-6.2-astra-healthcare/</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>GPT-6.2 Sol Healthcare</title>
+      <link>https://llmpricing.dev/m/openai/gpt-6.2-sol-healthcare/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/openai/gpt-6.2-sol-healthcare/</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hy-MT3-1.8B</title>
+      <link>https://llmpricing.dev/m/tencent/hy-mt3-1.8b/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/tencent/hy-mt3-1.8b/</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
