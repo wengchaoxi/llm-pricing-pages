@@ -6,7 +6,7 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:41:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:18:07 GMT</lastBuildDate>
     <item>
       <title>Ergo Abliterated</title>
       <link>https://llmpricing.dev/m/lyber/ergo-abliterated/</link>
