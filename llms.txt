@@ -1,13 +1,13 @@
 # LLM Pricing
 
-> Pricing, quality leaderboards and selection tools for 1412+ LLM/chat models across 332 providers. Data from models.dev and Artificial Analysis.
+> Pricing, quality leaderboards and selection tools for 1414+ LLM/chat models across 332 providers. Data from models.dev and Artificial Analysis.
 
 ## Overview
 
-- Models: 1412
+- Models: 1414
 - Providers: 332
-- Provider quotes: 10185
-- Data synced: 2026-12-11
+- Provider quotes: 10189
+- Data synced: 2026-12-12
 
 ## About
 
@@ -23,10 +23,10 @@ Methodology:
 ## Data sources
 
 - Pricing & capabilities: models.dev (MIT licensed).
-- Official media generation pricing: vendor pricing pages (101 models, checked 2026-12-10).
+- Official media generation pricing: vendor pricing pages (100 models, checked 2026-12-10).
 - Quality, coding, agentic, speed & cost-per-task scores: Artificial Analysis.
 - Real-world usage (30-day tokens): OpenRouter.
-- Data is refreshed regularly (last sync 2026-12-11); prices are indicative — always confirm on each provider's official page.
+- Data is refreshed regularly (last sync 2026-12-12); prices are indicative — always confirm on each provider's official page.
 
 ## Key pages
 
@@ -79,7 +79,7 @@ Normalized data is published as free static JSON (CC BY 4.0, no key required):
 
 - [GLM-5.3](https://llmpricing.dev/m/zhipuai/glm-5.3/) — Z.AI (official), $1.40/$4.40 per 1M, 199 providers
 - [GLM-5.3-Flash](https://llmpricing.dev/m/zhipuai/glm-5.3-flash/) — Z.AI (official), $0.15/$0.50 per 1M, 186 providers
-- [DeepSeek V4.1 Flash 1017](https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017/) — DeepSeek (official), $0.15/$0.60 per 1M, 179 providers
+- [DeepSeek V4.1 Flash 1017](https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017/) — DeepSeek (official), $0.15/$0.60 per 1M, 181 providers
 - [Kimi K3](https://llmpricing.dev/m/moonshotai/kimi-k3/) — Moonshot AI (official), $3.00/$15.00 per 1M, 144 providers
 - [DeepSeek V4.1 Flash](https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash/) — no official API price; lowest paid $0.04/$0.16 per 1M via Ezkielyna, 136 providers
 - [GLM-5.2](https://llmpricing.dev/m/zhipuai/glm-5.2/) — Z.AI (official), $1.40/$4.40 per 1M, 124 providers
@@ -104,7 +104,7 @@ Normalized data is published as free static JSON (CC BY 4.0, no key required):
 - [Claude Haiku 5.5](https://llmpricing.dev/m/anthropic/claude-haiku-5-5/) — Anthropic (official), $0.10/$0.50 per 1M, 69 providers
 - [DeepSeek V4 Pro 0813](https://llmpricing.dev/m/deepseek/deepseek-v4-pro-0813/) — DeepSeek (official), $0.66/$1.98 per 1M, 68 providers
 - [Claude Opus 4.7](https://llmpricing.dev/m/anthropic/claude-opus-4-7/) — Anthropic (official), $5.00/$25.00 per 1M, 68 providers
-- [Gemma 4 31B IT](https://llmpricing.dev/m/google/gemma-4-31b-it/) — Google (official), $0/$0 per 1M, 67 providers
+- [Gemma 4 31B IT](https://llmpricing.dev/m/google/gemma-4-31b-it/) — Google (official), $0/$0 per 1M, 66 providers
 - [Claude Fable 5.1](https://llmpricing.dev/m/anthropic/claude-fable-5-1/) — Anthropic (official), $10.00/$50.00 per 1M, 65 providers
 - [DeepSeek V4 Flash](https://llmpricing.dev/m/deepseek/deepseek-v4-flash/) — no official API price; lowest paid $0.063/$0.125 per 1M via UnoRouter, 64 providers
 - [GPT-5.5](https://llmpricing.dev/m/openai/gpt-5.5/) — OpenAI (official), $5.00/$30.00 per 1M, 64 providers
@@ -170,7 +170,6 @@ Normalized data is published as free static JSON (CC BY 4.0, no key required):
 - [GPT Image 2.5 Sunburst](https://llmpricing.dev/m/openai/gpt-image-2.5-sunburst/) — OpenAI, published tariff from $30.00 per 1M image tokens; size, quality and editing conditions may vary
 - [Grok Imagine Image](https://llmpricing.dev/m/xai/grok-imagine-image/) — xAI, published tariff from $0.02 per image; size, quality and editing conditions may vary
 - [Grok Imagine Image 2.0](https://llmpricing.dev/m/xai/grok-imagine-image-2.0/) — xAI, published tariff from $0.04 per image; size, quality and editing conditions may vary
-- [FLUX.2 Klein 4B](https://llmpricing.dev/m/black-forest-labs/flux.2-klein-4b/) — Black Forest Labs, published tariff from $0.014 per image; size, quality and editing conditions may vary
 - [Qwen Image 2.0](https://llmpricing.dev/m/alibaba/qwen-image-2.0/) — Alibaba Cloud Model Studio, published tariff from $0.035 per image; size, quality and editing conditions may vary
 - [Qwen Image 2.0 Pro](https://llmpricing.dev/m/alibaba/qwen-image-2.0-pro/) — Alibaba Cloud Model Studio, published tariff from $0.075 per image; size, quality and editing conditions may vary
 - [Wan2.7 Image](https://llmpricing.dev/m/misc/wan2.7-image/) — Alibaba Cloud Model Studio, published tariff from $0.03 per image; size, quality and editing conditions may vary
