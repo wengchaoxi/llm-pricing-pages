@@ -6,7 +6,7 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:58:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:33:47 GMT</lastBuildDate>
     <item>
       <title>GPT-6.3 Astra</title>
       <link>https://llmpricing.dev/m/openai/gpt-6.3-astra/</link>
@@ -284,12 +284,6 @@
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Seaglass Alpha Free</title>
-      <link>https://llmpricing.dev/m/misc/seaglass-alpha-free/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/misc/seaglass-alpha-free/</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Solar Pro 4 Contributor Thinking</title>
       <link>https://llmpricing.dev/m/upstage/solar-pro-4-contributor-thinking/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/upstage/solar-pro-4-contributor-thinking/</guid>
@@ -305,6 +299,12 @@
       <title>GPT-6.1 Sol Healthcare</title>
       <link>https://llmpricing.dev/m/openai/gpt-6.1-sol-healthcare/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/openai/gpt-6.1-sol-healthcare/</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>GPT-6.2 Astra Healthcare</title>
+      <link>https://llmpricing.dev/m/openai/gpt-6.2-astra-healthcare/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/openai/gpt-6.2-astra-healthcare/</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
