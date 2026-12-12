@@ -6,7 +6,7 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:55:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:29:44 GMT</lastBuildDate>
     <item>
       <title>GPT-6 Luna Healthcare</title>
       <link>https://llmpricing.dev/m/openai/gpt-6-luna-healthcare/</link>
@@ -176,6 +176,12 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>DeepSeek V4.1 Flash 1017 Ultrafast</title>
+      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>MiniMax-M4</title>
       <link>https://llmpricing.dev/m/minimax/minimax-m4/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/minimax/minimax-m4/</guid>
@@ -300,12 +306,6 @@
       <link>https://llmpricing.dev/m/upstage/solar-pro-4-contributor-thinking/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/upstage/solar-pro-4-contributor-thinking/</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GPT-6 Astra Healthcare</title>
-      <link>https://llmpricing.dev/m/openai/gpt-6-astra-healthcare/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/openai/gpt-6-astra-healthcare/</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
