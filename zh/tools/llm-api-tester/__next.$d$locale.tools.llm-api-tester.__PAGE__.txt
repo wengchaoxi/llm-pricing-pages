@@ -1,0 +1,80 @@
+1:"$Sreact.fragment"
+2:I[50877,["/_next/static/chunks/44dwlckvpelgp.js","/_next/static/chunks/2k2kaw3tigbpu.js","/_next/static/chunks/287nkuvmk1g2o.js","/_next/static/chunks/28v4hvdcn6px4.js","/_next/static/chunks/3g6bufw0ba4w9.js"],"MessagesScope"]
+3:I[51099,["/_next/static/chunks/44dwlckvpelgp.js","/_next/static/chunks/2k2kaw3tigbpu.js","/_next/static/chunks/287nkuvmk1g2o.js","/_next/static/chunks/28v4hvdcn6px4.js","/_next/static/chunks/3g6bufw0ba4w9.js"],"EndpointTool"]
+4:I[26266,["/_next/static/chunks/44dwlckvpelgp.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[26266,["/_next/static/chunks/44dwlckvpelgp.js"],"ViewportBoundary"]
+a:I[26266,["/_next/static/chunks/44dwlckvpelgp.js"],"MetadataBoundary"]
+8:X
+45:X
+45:C
+0:{"buildId":"l4AvP7Rr1olW1yJHLg9cF","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"messages":{"endpointTool":{"privacy":"密钥只发往这个地址，不会保存。","format":"API 格式","formats":{"openai":"OpenAI 兼容","anthropic":"Anthropic","gemini":"Gemini"},"baseUrl":"Base URL","apiKey":"API key","listing":"加载中…","modelsCount":"共 {count} 个","filter":"筛选，或输入模型 ID","colModel":"模型","colContext":"上下文","colPrice":"价格 / 1M","notInCatalog":"未收录","notChat":"非对话模型","noModels":"没有模型","showing":"显示 {shown} / {total}","picked":"已选 {count} / {max}","prompt":"提示词","maxTokens":"最大 token","runs":"次数","run":"开始测试","stop":"停止","progress":"{done} / {total}","colRuns":"成功","colTtft":"首 token","colTps":"token/秒","colTokens":"输入 / 输出 token","colCost":"花费","estimated":"估算","spendTitle":"本次花费","spendLine":"{count} 次请求，输入 {input} / 输出 {output}","reset":"清零","unpriced":"{count} 次未计价","err":{"auth":"认证失败（HTTP {status}）。","notFound":"未找到（HTTP {status}）。检查 Base URL。","rateLimit":"被限流（HTTP {status}）。","http":"服务器错误（HTTP {status}）。","network":"无响应：CORS、地址不可达或连接中断。","timeout":"超时。","noOutput":"响应里没有文本。","badUrl":"请输入有效的 http(s) 地址。","mixed":"HTTPS 页面不能访问 localhost 以外的 http:// 地址。"},"apiKeyPlaceholder":"可留空","addModel":"添加「{id}」","emptyHint":"填入 Base URL 和 API key，模型会自动加载。","colResult":"结果","modelsTitle":"模型","showKey":"显示密钥","hideKey":"隐藏密钥","clearFilter":"清除"},"tools":{"items":{"endpoint":{"name":"LLM API 测试"}},"picker":{"remove":"移除 {name}"},"tabs":{"token":"Token 计数"}},"kinds":{"text":"文本 / 对话","image":"图像生成","video":"视频生成"},"subsCatalog":{"title":"套餐价格"},"subTool":{"title":"订阅 vs 按量"},"common":{"backTo":"← 返回{label}","dash":"—","retry":"重试"}},"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(u){var h=document.head;u.forEach(function(x){var l=document.createElement(\"link\");l.rel=\"preload\";l.as=\"fetch\";l.crossOrigin=\"anonymous\";l.href=x;h.appendChild(l)})})([\"/rows/manifest.json\",\"/rows/rows-000.json\",\"/rows/rows-001.json\",\"/rows/rows-002.json\",\"/rows/rows-003.json\"])"}}],[["$","script","0",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://llmpricing.dev/zh/tools/llm-api-tester/\",\"url\":\"https://llmpricing.dev/zh/tools/llm-api-tester/\",\"name\":\"LLM API 测试：列出模型、测速、计费 | LLM Pricing\",\"description\":\"在浏览器里测试任意 LLM API：列出 OpenAI 兼容、Anthropic 或 Gemini 端点的模型，测量首 token 延迟与每秒 token 数，并按官方价格累计花费。\",\"inLanguage\":\"zh-CN\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"LLM Pricing\",\"url\":\"https://llmpricing.dev/\"},\"about\":{\"@type\":\"Thing\",\"name\":\"Large language model API pricing\"},\"speakable\":{\"@type\":\"SpeakableSpecification\",\"cssSelector\":[\"h1\"]}}"}}],["$","script","1",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"工具\",\"item\":\"https://llmpricing.dev/zh/tools/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"LLM API 测试\",\"item\":\"https://llmpricing.dev/zh/tools/llm-api-tester/\"}]}"}}]],["$","$L3",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/28v4hvdcn6px4.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3g6bufw0ba4w9.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#060d13","media":"(prefers-color-scheme: dark)"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"LLM API 测试：列出模型、测速、计费 | LLM Pricing"}],["$","meta","1",{"name":"description","content":"在浏览器里测试任意 LLM API：列出 OpenAI 兼容、Anthropic 或 Gemini 端点的模型，测量首 token 延迟与每秒 token 数，并按官方价格累计花费。"}],["$","meta","2",{"name":"application-name","content":"LLM Pricing"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40","$L41"]}]}]}],null]}],"isPartial":"$@42","staleTime":"$8","varyParams":null},{"rsc":"$L43","isPartial":"$@44","staleTime":"$8","varyParams":"$45"},{"rsc":"$L46","isPartial":"$@47","staleTime":"$8","varyParams":"$45"}],"isUpgradeableISRFallback":false,"a":"$@48","rootVaryParams":null,"needsRuntimeRequest":"$@49"}
+4a:I[82886,["/_next/static/chunks/44dwlckvpelgp.js"],"IconMark"]
+4b:I[68223,["/_next/static/chunks/44dwlckvpelgp.js"],"default"]
+4c:I[16317,["/_next/static/chunks/44dwlckvpelgp.js"],"default"]
+6:null
+b:["$","meta","3",{"name":"author","content":"@chaoxiweng"}]
+c:["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}]
+d:["$","meta","5",{"name":"creator","content":"@chaoxiweng"}]
+e:["$","meta","6",{"name":"robots","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}]
+f:["$","meta","7",{"name":"google-adsense-account","content":"ca-pub-8993454504398316"}]
+10:["$","link","8",{"rel":"canonical","href":"https://llmpricing.dev/zh/tools/llm-api-tester/"}]
+11:["$","link","9",{"rel":"alternate","hrefLang":"en","href":"https://llmpricing.dev/en/tools/llm-api-tester/"}]
+12:["$","link","10",{"rel":"alternate","hrefLang":"zh","href":"https://llmpricing.dev/zh/tools/llm-api-tester/"}]
+13:["$","link","11",{"rel":"alternate","hrefLang":"es","href":"https://llmpricing.dev/es/tools/llm-api-tester/"}]
+14:["$","link","12",{"rel":"alternate","hrefLang":"fr","href":"https://llmpricing.dev/fr/tools/llm-api-tester/"}]
+15:["$","link","13",{"rel":"alternate","hrefLang":"de","href":"https://llmpricing.dev/de/tools/llm-api-tester/"}]
+16:["$","link","14",{"rel":"alternate","hrefLang":"ja","href":"https://llmpricing.dev/ja/tools/llm-api-tester/"}]
+17:["$","link","15",{"rel":"alternate","hrefLang":"ru","href":"https://llmpricing.dev/ru/tools/llm-api-tester/"}]
+18:["$","link","16",{"rel":"alternate","hrefLang":"ko","href":"https://llmpricing.dev/ko/tools/llm-api-tester/"}]
+19:["$","link","17",{"rel":"alternate","hrefLang":"pt","href":"https://llmpricing.dev/pt/tools/llm-api-tester/"}]
+1a:["$","link","18",{"rel":"alternate","hrefLang":"id","href":"https://llmpricing.dev/id/tools/llm-api-tester/"}]
+1b:["$","link","19",{"rel":"alternate","hrefLang":"hi","href":"https://llmpricing.dev/hi/tools/llm-api-tester/"}]
+1c:["$","link","20",{"rel":"alternate","hrefLang":"ar","href":"https://llmpricing.dev/ar/tools/llm-api-tester/"}]
+1d:["$","link","21",{"rel":"alternate","hrefLang":"it","href":"https://llmpricing.dev/it/tools/llm-api-tester/"}]
+1e:["$","link","22",{"rel":"alternate","hrefLang":"tr","href":"https://llmpricing.dev/tr/tools/llm-api-tester/"}]
+1f:["$","link","23",{"rel":"alternate","hrefLang":"x-default","href":"https://llmpricing.dev/en/tools/llm-api-tester/"}]
+20:["$","meta","24",{"name":"format-detection","content":"telephone=no, date=no, address=no, email=no"}]
+21:["$","meta","25",{"name":"msvalidate.01","content":"2ADD08D32D4D5D7B114AD1F42793E891"}]
+22:["$","meta","26",{"property":"og:title","content":"LLM API 测试：列出模型、测速、计费 | LLM Pricing"}]
+23:["$","meta","27",{"property":"og:description","content":"在浏览器里测试任意 LLM API：列出 OpenAI 兼容、Anthropic 或 Gemini 端点的模型，测量首 token 延迟与每秒 token 数，并按官方价格累计花费。"}]
+24:["$","meta","28",{"property":"og:url","content":"https://llmpricing.dev/zh/tools/llm-api-tester/"}]
+25:["$","meta","29",{"property":"og:site_name","content":"LLM Pricing"}]
+26:["$","meta","30",{"property":"og:locale","content":"zh_CN"}]
+27:["$","meta","31",{"property":"og:image","content":"https://llmpricing.dev/og.png"}]
+28:["$","meta","32",{"property":"og:image:width","content":"1200"}]
+29:["$","meta","33",{"property":"og:image:height","content":"630"}]
+2a:["$","meta","34",{"property":"og:image:alt","content":"LLM Pricing — compare LLM API pricing across every provider"}]
+2b:["$","meta","35",{"property":"og:locale:alternate","content":"en_US"}]
+2c:["$","meta","36",{"property":"og:locale:alternate","content":"es_ES"}]
+2d:["$","meta","37",{"property":"og:locale:alternate","content":"fr_FR"}]
+2e:["$","meta","38",{"property":"og:locale:alternate","content":"de_DE"}]
+2f:["$","meta","39",{"property":"og:locale:alternate","content":"ja_JP"}]
+30:["$","meta","40",{"property":"og:locale:alternate","content":"ru_RU"}]
+31:["$","meta","41",{"property":"og:locale:alternate","content":"ko_KR"}]
+32:["$","meta","42",{"property":"og:locale:alternate","content":"pt_BR"}]
+33:["$","meta","43",{"property":"og:locale:alternate","content":"id_ID"}]
+34:["$","meta","44",{"property":"og:locale:alternate","content":"hi_IN"}]
+35:["$","meta","45",{"property":"og:locale:alternate","content":"ar"}]
+36:["$","meta","46",{"property":"og:locale:alternate","content":"it_IT"}]
+37:["$","meta","47",{"property":"og:locale:alternate","content":"tr_TR"}]
+38:["$","meta","48",{"property":"og:type","content":"website"}]
+39:["$","meta","49",{"name":"twitter:card","content":"summary_large_image"}]
+3a:["$","meta","50",{"name":"twitter:site","content":"@chaoxiweng"}]
+3b:["$","meta","51",{"name":"twitter:creator","content":"@chaoxiweng"}]
+3c:["$","meta","52",{"name":"twitter:title","content":"LLM API 测试：列出模型、测速、计费 | LLM Pricing"}]
+3d:["$","meta","53",{"name":"twitter:description","content":"在浏览器里测试任意 LLM API：列出 OpenAI 兼容、Anthropic 或 Gemini 端点的模型，测量首 token 延迟与每秒 token 数，并按官方价格累计花费。"}]
+3e:["$","meta","54",{"name":"twitter:image","content":"https://llmpricing.dev/og.png"}]
+3f:["$","link","55",{"rel":"icon","href":"/favicon.ico?favicon.0ddec_x2apluo.ico","sizes":"48x48","type":"image/x-icon"}]
+40:["$","link","56",{"rel":"icon","href":"/icon.svg?icon.0cky9s9a1x7kx.svg","sizes":"any","type":"image/svg+xml"}]
+41:["$","$L4a","57",{}]
+43:["$","$1","c",{"children":[null,["$","$L4b",null,{"parallelRouterKey":"children","template":["$","$L4c",null,{}]}]]}]
+46:["$","$1","c",{"children":[null,["$","$L4b",null,{"parallelRouterKey":"children","template":["$","$L4c",null,{}]}]]}]
+49:true
+8:300
+8:C
+48:0
+44:"$undefined"
+47:"$undefined"
+7:"$undefined"
+42:"$undefined"
