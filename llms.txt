@@ -6,7 +6,7 @@
 
 - Models: 1414
 - Providers: 332
-- Provider quotes: 10194
+- Provider quotes: 10196
 - Data synced: 2026-12-13
 
 ## About
