@@ -1,13 +1,13 @@
 # LLM Pricing
 
-> Pricing, quality leaderboards and selection tools for 1414+ LLM/chat models across 332 providers. Data from models.dev and Artificial Analysis.
+> Pricing, quality leaderboards and selection tools for 1412+ LLM/chat models across 332 providers. Data from models.dev and Artificial Analysis.
 
 ## Overview
 
-- Models: 1414
+- Models: 1412
 - Providers: 332
-- Provider quotes: 10196
-- Data synced: 2026-12-13
+- Provider quotes: 10198
+- Data synced: 2026-12-14
 
 ## About
 
@@ -26,7 +26,7 @@ Methodology:
 - Official media generation pricing: vendor pricing pages (100 models, checked 2026-12-10).
 - Quality, coding, agentic, speed & cost-per-task scores: Artificial Analysis.
 - Real-world usage (30-day tokens): OpenRouter.
-- Data is refreshed regularly (last sync 2026-12-13); prices are indicative — always confirm on each provider's official page.
+- Data is refreshed regularly (last sync 2026-12-14); prices are indicative — always confirm on each provider's official page.
 
 ## Key pages
 
@@ -84,8 +84,8 @@ Normalized data is published as free static JSON (CC BY 4.0, no key required):
 - [Kimi K3](https://llmpricing.dev/m/moonshotai/kimi-k3/) — Moonshot AI (official), $3.00/$15.00 per 1M, 144 providers
 - [DeepSeek V4.1 Flash](https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash/) — no official API price; lowest paid $0.04/$0.16 per 1M via Ezkielyna, 136 providers
 - [GLM-5.2](https://llmpricing.dev/m/zhipuai/glm-5.2/) — Z.AI (official), $1.40/$4.40 per 1M, 123 providers
-- [Kimi K3.1 Pro](https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro/) — Moonshot AI (official), $2.00/$10.00 per 1M, 118 providers
-- [GPT OSS 120B](https://llmpricing.dev/m/openai/gpt-oss-120b/) — no official API price; lowest paid $0.03/$0.15 per 1M via Kilo Gateway, 91 providers
+- [Kimi K3.1 Pro](https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro/) — Moonshot AI (official), $2.00/$10.00 per 1M, 119 providers
+- [GPT OSS 120B](https://llmpricing.dev/m/openai/gpt-oss-120b/) — no official API price; lowest paid $0.03/$0.15 per 1M via Hugging Face, 91 providers
 - [Qwen3.8 27B](https://llmpricing.dev/m/alibaba/qwen3.8-27b/) — no official API price; lowest paid $0.045/$0.32 per 1M via engy, 89 providers
 - [DeepSeek V4 Flash 0731](https://llmpricing.dev/m/deepseek/deepseek-v4-flash-0731/) — no official API price; lowest paid $0.04/$0.079 per 1M via SAGG, 84 providers
 - [GPT-5.6 Sol](https://llmpricing.dev/m/openai/gpt-5.6-sol/) — OpenAI (official), $5.00/$30.00 per 1M, 83 providers
