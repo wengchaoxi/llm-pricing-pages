@@ -6,7 +6,31 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:18:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:12:04 GMT</lastBuildDate>
+    <item>
+      <title>Arrow 2.5</title>
+      <link>https://llmpricing.dev/m/quiverai/arrow-2.5/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/quiverai/arrow-2.5/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Arrow 2.5 Telos</title>
+      <link>https://llmpricing.dev/m/quiverai/arrow-2.5-telos/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/quiverai/arrow-2.5-telos/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DeepSeek V4.1 Flash 1214 Abliterated (Dealign)</title>
+      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-abliterated/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-abliterated/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DeepSeek V4.1 Flash 1214 Abliterated (Dealign) Thinking</title>
+      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-abliterated-thinking/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-abliterated-thinking/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>DeepSeek V4.1 Flash 1214 Uncensored</title>
       <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-uncensored/</link>
@@ -17,6 +41,18 @@
       <title>DeepSeek V4.1 Flash 1214 Uncensored (OpenUncensored) (Thinking)</title>
       <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-uncensored-thinking/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-uncensored-thinking/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Fugu Max v2</title>
+      <link>https://llmpricing.dev/m/sakana/fugu-max-v2/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/sakana/fugu-max-v2/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Seed 2.2 Turbo</title>
+      <link>https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -266,46 +302,10 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>ScaleDown Toolcall</title>
+      <title>ScaleDown: Toolcall</title>
       <link>https://llmpricing.dev/m/scaledown/toolcall/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ScaleDown: Toolcall (free)</title>
-      <link>https://llmpricing.dev/m/scaledown/toolcall-free/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall-free/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Step 5</title>
-      <link>https://llmpricing.dev/m/stepfun/step-5/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/stepfun/step-5/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Gemini Carbon Latest</title>
-      <link>https://llmpricing.dev/m/google/gemini-carbon-latest/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/google/gemini-carbon-latest/</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Gemini Hydrogen Latest</title>
-      <link>https://llmpricing.dev/m/google/gemini-hydrogen-latest/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/google/gemini-hydrogen-latest/</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Gemini Neon Latest</title>
-      <link>https://llmpricing.dev/m/google/gemini-neon-latest/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/google/gemini-neon-latest/</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Hemmingway-1</title>
-      <link>https://llmpricing.dev/m/hemmingway/hemmingway-1/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/hemmingway/hemmingway-1/</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
