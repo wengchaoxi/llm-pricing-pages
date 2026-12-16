@@ -6,7 +6,7 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:12:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:26:15 GMT</lastBuildDate>
     <item>
       <title>Arrow 2.5</title>
       <link>https://llmpricing.dev/m/quiverai/arrow-2.5/</link>
@@ -53,6 +53,12 @@
       <title>Seed 2.2 Turbo</title>
       <link>https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Toolcall Fast (free)</title>
+      <link>https://llmpricing.dev/m/scaledown/toolcall-fast-free/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall-fast-free/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -239,12 +245,6 @@
       <title>Cyber v1 (Nodecode)</title>
       <link>https://llmpricing.dev/m/nodecode/cyber-v1/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/nodecode/cyber-v1/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DeepSeek V4.1 Flash 1017 Ultrafast</title>
-      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
