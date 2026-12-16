@@ -6,7 +6,7 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:14:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:11:05 GMT</lastBuildDate>
     <item>
       <title>Arrow 2.5</title>
       <link>https://llmpricing.dev/m/quiverai/arrow-2.5/</link>
@@ -38,7 +38,7 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>DeepSeek V4.1 Flash 1214 Uncensored (OpenUncensored) (Thinking)</title>
+      <title>DeepSeek V4.1 Flash 1214 Uncensored (DealignAI) Thinking</title>
       <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-uncensored-thinking/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-uncensored-thinking/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
@@ -56,15 +56,15 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Seed 2.2 Turbo</title>
-      <link>https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</guid>
+      <title>ScaleDown: Toolcall Fast (free)</title>
+      <link>https://llmpricing.dev/m/scaledown/toolcall-fast-free/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall-fast-free/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Toolcall Fast (free)</title>
-      <link>https://llmpricing.dev/m/scaledown/toolcall-fast-free/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall-fast-free/</guid>
+      <title>Seed 2.2 Turbo</title>
+      <link>https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -248,6 +248,12 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>DeepSeek V4.1 Flash 1017 Ultrafast</title>
+      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>MiniMax-M4</title>
       <link>https://llmpricing.dev/m/minimax/minimax-m4/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/minimax/minimax-m4/</guid>
@@ -299,12 +305,6 @@
       <title>Qwen3.8 27B Uncensored FP8 TEE</title>
       <link>https://llmpricing.dev/m/tee/qwen3.8-27b-uncensored-fp8/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/tee/qwen3.8-27b-uncensored-fp8/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ScaleDown Toolcall</title>
-      <link>https://llmpricing.dev/m/scaledown/toolcall/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
