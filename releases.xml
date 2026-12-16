@@ -6,7 +6,7 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:26:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:57:32 GMT</lastBuildDate>
     <item>
       <title>Arrow 2.5</title>
       <link>https://llmpricing.dev/m/quiverai/arrow-2.5/</link>
@@ -47,6 +47,12 @@
       <title>Fugu Max v2</title>
       <link>https://llmpricing.dev/m/sakana/fugu-max-v2/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/sakana/fugu-max-v2/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Obliteratus Kimi K3.1 Pro</title>
+      <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-obliterated/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-obliterated/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -114,12 +120,6 @@
       <link>https://llmpricing.dev/m/dealignai/qwen4-35b-a3b-abliterated/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/dealignai/qwen4-35b-a3b-abliterated/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Obliteratus Kimi K3.1 Pro</title>
-      <link>https://llmpricing.dev/m/moonshotai/obliteratus-kimi-k3-1-pro/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/obliteratus-kimi-k3-1-pro/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Qwen4 35B A3B Heretic (Creekside)</title>
@@ -302,7 +302,7 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>ScaleDown: Toolcall</title>
+      <title>ScaleDown Toolcall</title>
       <link>https://llmpricing.dev/m/scaledown/toolcall/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
