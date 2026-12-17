@@ -6,7 +6,13 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:11:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:42:13 GMT</lastBuildDate>
+    <item>
+      <title>Abliterated Large Flash v2</title>
+      <link>https://llmpricing.dev/m/misc/abliteration-abliterated-model-large-flash-v2/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/misc/abliteration-abliterated-model-large-flash-v2/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Arrow 2.5</title>
       <link>https://llmpricing.dev/m/quiverai/arrow-2.5/</link>
@@ -230,6 +236,12 @@
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Juice 1</title>
+      <link>https://llmpricing.dev/m/magicpath/juice-1/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/magicpath/juice-1/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Qwen4 35B A3B Uncensored</title>
       <link>https://llmpricing.dev/m/alibaba/qwen4-35b-a3b-uncensored/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/alibaba/qwen4-35b-a3b-uncensored/</guid>
@@ -245,12 +257,6 @@
       <title>Cyber v1 (Nodecode)</title>
       <link>https://llmpricing.dev/m/nodecode/cyber-v1/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/nodecode/cyber-v1/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DeepSeek V4.1 Flash 1017 Ultrafast</title>
-      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -299,12 +305,6 @@
       <title>Ergo 1.0</title>
       <link>https://llmpricing.dev/m/amazon/ergo-1.0/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/amazon/ergo-1.0/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Qwen3.8 27B Uncensored FP8 TEE</title>
-      <link>https://llmpricing.dev/m/tee/qwen3.8-27b-uncensored-fp8/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/tee/qwen3.8-27b-uncensored-fp8/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
