@@ -6,7 +6,43 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:46:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:27:55 GMT</lastBuildDate>
+    <item>
+      <title>INTELLECT-4 (free)</title>
+      <link>https://llmpricing.dev/m/prime-intellect/intellect-4-free/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/prime-intellect/intellect-4-free/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Prime Intellect: INTELLECT-4</title>
+      <link>https://llmpricing.dev/m/prime-intellect/intellect-4/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/prime-intellect/intellect-4/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gemini Helium</title>
+      <link>https://llmpricing.dev/m/google/gemini-helium/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/google/gemini-helium/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gemini Helium Latest</title>
+      <link>https://llmpricing.dev/m/google/gemini-helium-latest/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/google/gemini-helium-latest/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>LongCat-2.6-Flash-Preview</title>
+      <link>https://llmpricing.dev/m/meituan/longcat-2.6-flash-preview/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/meituan/longcat-2.6-flash-preview/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>StepAudio 3 Chat</title>
+      <link>https://llmpricing.dev/m/stepfun/stepaudio-3-chat/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/stepfun/stepaudio-3-chat/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>DeepSeek V4.1 Flash 1214 Abliterated</title>
       <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-abliterated/</link>
@@ -32,9 +68,27 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Nex AGI: Nex-IC</title>
+      <link>https://llmpricing.dev/m/nex-agi/nex-ic/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/nex-agi/nex-ic/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Abliterated Large Flash v2</title>
       <link>https://llmpricing.dev/m/misc/abliteration-abliterated-model-large-flash-v2/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/misc/abliteration-abliterated-model-large-flash-v2/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coze 2.2 Turbo</title>
+      <link>https://llmpricing.dev/m/bytedance-seed/coze-2.2-turbo/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/bytedance-seed/coze-2.2-turbo/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Seed 2.2 Turbo</title>
+      <link>https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -80,15 +134,15 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Seed 2.2 Turbo</title>
-      <link>https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>DeepSeek V4.1 Flash 1214</title>
       <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>deepseek-v4.1-flash-latest</title>
+      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-latest/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-latest/</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -156,6 +210,12 @@
       <link>https://llmpricing.dev/m/creekside/qwen4-35b-a3b-uncensored/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/creekside/qwen4-35b-a3b-uncensored/</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>GLM 5.3 Flash Cybersecurity</title>
+      <link>https://llmpricing.dev/m/zhipuai/glm-5.3-flash-cybersecurity/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.3-flash-cybersecurity/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Kimi K3.1 Pro Cyber</title>
@@ -246,66 +306,6 @@
       <link>https://llmpricing.dev/m/alibaba/qwen4-35b-a3b-abliterated/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/alibaba/qwen4-35b-a3b-abliterated/</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Juice 1</title>
-      <link>https://llmpricing.dev/m/magicpath/juice-1/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/magicpath/juice-1/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Qwen4 35B A3B Uncensored</title>
-      <link>https://llmpricing.dev/m/alibaba/qwen4-35b-a3b-uncensored/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/alibaba/qwen4-35b-a3b-uncensored/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Qwen4 35B-A3B</title>
-      <link>https://llmpricing.dev/m/alibaba/qwen4-35b-a3b/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/alibaba/qwen4-35b-a3b/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cyber v1 (Nodecode)</title>
-      <link>https://llmpricing.dev/m/nodecode/cyber-v1/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/nodecode/cyber-v1/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DeepSeek V4.1 Flash 1017 Ultrafast</title>
-      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1017-ultrafast/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>MiniMax-M4</title>
-      <link>https://llmpricing.dev/m/minimax/minimax-m4/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/minimax/minimax-m4/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>OrcaCyber Ergo 1.0</title>
-      <link>https://llmpricing.dev/m/orca/orcacyber-ergo-1.0/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/orca/orcacyber-ergo-1.0/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Solar Mini 4.5</title>
-      <link>https://llmpricing.dev/m/upstage/solar-mini-4-5/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/upstage/solar-mini-4-5/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Flint 1.1</title>
-      <link>https://llmpricing.dev/m/recursive/flint-v1.1/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/recursive/flint-v1.1/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Flint 1.1 (free)</title>
-      <link>https://llmpricing.dev/m/recursive/flint-v1.1-free/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/recursive/flint-v1.1-free/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
