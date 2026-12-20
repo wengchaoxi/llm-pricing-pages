@@ -6,7 +6,7 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:27:55 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:36:44 GMT</lastBuildDate>
     <item>
       <title>INTELLECT-4 (free)</title>
       <link>https://llmpricing.dev/m/prime-intellect/intellect-4-free/</link>
@@ -18,6 +18,12 @@
       <link>https://llmpricing.dev/m/prime-intellect/intellect-4/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/prime-intellect/intellect-4/</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Affine-I-9B</title>
+      <link>https://llmpricing.dev/m/affine/affine-i-9b/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/affine/affine-i-9b/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Gemini Helium</title>
@@ -35,6 +41,12 @@
       <title>LongCat-2.6-Flash-Preview</title>
       <link>https://llmpricing.dev/m/meituan/longcat-2.6-flash-preview/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/meituan/longcat-2.6-flash-preview/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Muse Glimmer 1.5</title>
+      <link>https://llmpricing.dev/m/meta/muse-glimmer-1.5/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/meta/muse-glimmer-1.5/</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -75,8 +87,8 @@
     </item>
     <item>
       <title>Abliterated Large Flash v2</title>
-      <link>https://llmpricing.dev/m/misc/abliteration-abliterated-model-large-flash-v2/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/misc/abliteration-abliterated-model-large-flash-v2/</guid>
+      <link>https://llmpricing.dev/m/abliteration-ai/abliteration-abliterated-model-large-flash-v2/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/abliteration-ai/abliteration-abliterated-model-large-flash-v2/</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -206,9 +218,9 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Qwen4 35B A3B Heretic (Creekside)</title>
-      <link>https://llmpricing.dev/m/creekside/qwen4-35b-a3b-uncensored/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/creekside/qwen4-35b-a3b-uncensored/</guid>
+      <title>Orion Plus 27.1</title>
+      <link>https://llmpricing.dev/m/substrate-ai/orion-plus-27.1/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/substrate-ai/orion-plus-27.1/</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -293,18 +305,6 @@
       <title>Kimi K3.1 Pro Abliterated</title>
       <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-abliterated/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-abliterated/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Kimi K3.1 Pro Uncensored (Astorias)</title>
-      <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-uncensored/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-uncensored/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Qwen4 35B A3B Abliterated</title>
-      <link>https://llmpricing.dev/m/alibaba/qwen4-35b-a3b-abliterated/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/alibaba/qwen4-35b-a3b-abliterated/</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
