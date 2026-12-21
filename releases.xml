@@ -6,17 +6,17 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:36:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:25:32 GMT</lastBuildDate>
+    <item>
+      <title>Abliterated Large Flash v2</title>
+      <link>https://llmpricing.dev/m/abliteration-ai/abliterated-model-large-flash-v2/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/abliteration-ai/abliterated-model-large-flash-v2/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>INTELLECT-4 (free)</title>
       <link>https://llmpricing.dev/m/prime-intellect/intellect-4-free/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/prime-intellect/intellect-4-free/</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Prime Intellect: INTELLECT-4</title>
-      <link>https://llmpricing.dev/m/prime-intellect/intellect-4/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/prime-intellect/intellect-4/</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -35,6 +35,12 @@
       <title>Gemini Helium Latest</title>
       <link>https://llmpricing.dev/m/google/gemini-helium-latest/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/google/gemini-helium-latest/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>INTELLECT-4</title>
+      <link>https://llmpricing.dev/m/prime-intellect/intellect-4/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/prime-intellect/intellect-4/</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -86,12 +92,6 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Abliterated Large Flash v2</title>
-      <link>https://llmpricing.dev/m/abliteration-ai/abliteration-abliterated-model-large-flash-v2/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/abliteration-ai/abliteration-abliterated-model-large-flash-v2/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Coze 2.2 Turbo</title>
       <link>https://llmpricing.dev/m/bytedance-seed/coze-2.2-turbo/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/bytedance-seed/coze-2.2-turbo/</guid>
@@ -137,6 +137,12 @@
       <title>Fugu Max v2</title>
       <link>https://llmpricing.dev/m/sakana/fugu-max-v2/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/sakana/fugu-max-v2/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Obliteratus Kimi K3.1 Pro</title>
+      <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-obliterated/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-obliterated/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -210,12 +216,6 @@
       <link>https://llmpricing.dev/m/dealignai/qwen4-35b-a3b-abliterated/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/dealignai/qwen4-35b-a3b-abliterated/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Obliteratus Kimi K3.1 Pro</title>
-      <link>https://llmpricing.dev/m/moonshotai/obliteratus-kimi-k3-1-pro/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/obliteratus-kimi-k3-1-pro/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Orion Plus 27.1</title>
