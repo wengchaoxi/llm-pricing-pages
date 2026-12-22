@@ -6,7 +6,37 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:25:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:26:42 GMT</lastBuildDate>
+    <item>
+      <title>Kimi K3.2 Flash</title>
+      <link>https://llmpricing.dev/m/moonshotai/kimi-k3.2-flash/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.2-flash/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Claude Opus 5.6</title>
+      <link>https://llmpricing.dev/m/anthropic/claude-opus-5-6/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/anthropic/claude-opus-5-6/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Claude Sonnet 5.6</title>
+      <link>https://llmpricing.dev/m/anthropic/claude-sonnet-5-6/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/anthropic/claude-sonnet-5-6/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DeepSeek: DeepSeek V4.1 Flash 1214 Ultrafast</title>
+      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-ultrafast/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-ultrafast/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SubQ Savant 1.5</title>
+      <link>https://llmpricing.dev/m/subquadratic/subq-savant-1.5/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/subquadratic/subq-savant-1.5/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Abliterated Large Flash v2</title>
       <link>https://llmpricing.dev/m/abliteration-ai/abliterated-model-large-flash-v2/</link>
@@ -276,36 +306,6 @@
       <link>https://llmpricing.dev/m/routerhub/qwen4-abliterated/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/routerhub/qwen4-abliterated/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Qwen4 Uncensored Roleplay (RouterHub)</title>
-      <link>https://llmpricing.dev/m/routerhub/qwen4-uncensored-roleplay/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/routerhub/qwen4-uncensored-roleplay/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon Ergo Abliterated</title>
-      <link>https://llmpricing.dev/m/misc/ergo-1.0-abliterated/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/misc/ergo-1.0-abliterated/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon Ergo Abliterated (morph)</title>
-      <link>https://llmpricing.dev/m/morph/ergo-1.0-abliterated/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/morph/ergo-1.0-abliterated/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DeepSeek V4.1 Flash Abliterated</title>
-      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-abliterated/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-abliterated/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Kimi K3.1 Pro Abliterated</title>
-      <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-abliterated/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-abliterated/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
