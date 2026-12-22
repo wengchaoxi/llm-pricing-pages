@@ -46,6 +46,7 @@ Methodology:
 - [Subscription vs API](https://llmpricing.dev/en/tools/ai-subscription-vs-api/): whether an AI subscription beats pay-as-you-go for your usage (ranges, not single points)
 - [AI subscription prices](https://llmpricing.dev/en/tools/ai-subscription-prices/): consumer plans and quotas for ChatGPT, Claude, Gemini, Grok, Perplexity, Copilot and more
 - [LLM API tester](https://llmpricing.dev/en/tools/llm-api-tester/): enter a base URL and API key (OpenAI-compatible, Anthropic or Gemini format) to list models, run streaming speed tests from the browser and total the spend at official list prices
+- [VRAM calculator](https://llmpricing.dev/en/tools/vram-calculator/): VRAM needed to run an open-weight model locally (weights, KV cache and overhead by quantization and context length), which GPUs and Macs fit it, and which models a given machine can run, with a theoretical tokens-per-second range
 - [Agent tool setup guides](https://llmpricing.dev/en/tools/ai-agent-setup/): point Claude Code, Codex CLI, Gemini CLI, Aider, opencode and Qwen Code at your own API key and endpoint
 
 ## Articles
