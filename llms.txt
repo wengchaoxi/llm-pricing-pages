@@ -53,6 +53,7 @@ Methodology:
 
 News and explainers on popular AI models and agent tools: what launched, which plans include it and what it costs. Plan prices and model rates are read from this site's data.
 
+- [How much VRAM does an LLM need? Using the VRAM calculator](https://llmpricing.dev/en/articles/vram-calculator/): Weights, KV cache and runtime overhead for 234 open-weight models, checked against 49 GPUs, Macs and data-center cards, with a decode-speed range.
 - [What is OpenAI Skydive? Computer control in the ChatGPT Mac app](https://llmpricing.dev/en/articles/what-is-openai-skydive/): Voice or text in, clicks and keystrokes out. Skydive streams the Mac desktop to the model and draws from the existing ChatGPT and Codex usage limits.
 - [AI cost calculator: estimate text (LLM), image and video generation cost](https://llmpricing.dev/en/articles/ai-cost-calculator/): Text models bill per token, image models per picture and video models per second, so each has its own calculator. A token counter compares tokenizers.
 - [AI subscription or API? Compare ChatGPT, Claude, Gemini and coding plans](https://llmpricing.dev/en/articles/ai-subscription-comparison/): 63 plan tiers from 14 AI products, and a calculator that compares a plan with per-token API cost. Only one plan publishes a quota the calculator can convert.
