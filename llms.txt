@@ -1,12 +1,12 @@
 # LLM Pricing
 
-> Pricing, quality leaderboards and selection tools for 1428+ LLM/chat models across 332 providers. Data from models.dev and Artificial Analysis.
+> Pricing, quality leaderboards and selection tools for 1424+ LLM/chat models across 332 providers. Data from models.dev and Artificial Analysis.
 
 ## Overview
 
-- Models: 1428
+- Models: 1424
 - Providers: 332
-- Provider quotes: 10850
+- Provider quotes: 10849
 - Data synced: 2026-12-22
 
 ## About
@@ -23,7 +23,7 @@ Methodology:
 ## Data sources
 
 - Pricing & capabilities: models.dev (MIT licensed).
-- Official media generation pricing: vendor pricing pages (99 models, checked 2026-12-10).
+- Official media generation pricing: vendor pricing pages (104 models, checked 2026-12-22).
 - Quality, coding, agentic, speed & cost-per-task scores: Artificial Analysis.
 - Real-world usage (30-day tokens): OpenRouter.
 - Data is refreshed regularly (last sync 2026-12-22); prices are indicative — always confirm on each provider's official page.
@@ -134,6 +134,7 @@ Normalized data is published as free static JSON (CC BY 4.0, no key required):
 - [HappyHorse 1.1 Image-to-Video](https://llmpricing.dev/m/misc/happyhorse-1.1-i2v/) — Alibaba Cloud Model Studio, published tariff from $0.07 per second; conditions vary by resolution, audio and input media
 - [HappyHorse 1.1 Reference-to-Video](https://llmpricing.dev/m/misc/happyhorse-1.1-r2v/) — Alibaba Cloud Model Studio, published tariff from $0.07 per second; conditions vary by resolution, audio and input media
 - [HappyHorse 1.1 Text-to-Video](https://llmpricing.dev/m/misc/happyhorse-1.1-t2v/) — Alibaba Cloud Model Studio, published tariff from $0.07 per second; conditions vary by resolution, audio and input media
+- [Veo-3.1](https://llmpricing.dev/m/google/veo-3.1/) — Google Vertex AI, published tariff from $0.20 per second; conditions vary by resolution, audio and input media
 - [Flux 3](https://llmpricing.dev/m/bfl/flux-3-video/) — Black Forest Labs, published tariff from $0.06 per second; conditions vary by resolution, audio and input media
 - [Grok Imagine](https://llmpricing.dev/m/xai/grok-imagine-video/) — xAI, published tariff from $0.05 per second; conditions vary by resolution, audio and input media
 - [MiniMax H3 Max](https://llmpricing.dev/m/minimax/minimax-h3-max/) — MiniMax, published tariff from $0.05 per second; conditions vary by resolution, audio and input media
@@ -173,6 +174,7 @@ Normalized data is published as free static JSON (CC BY 4.0, no key required):
 - [Nano Banana 2.1](https://llmpricing.dev/m/google/gemini-nano-banana-2.1/) — Google Vertex AI, published tariff from $0.034 per image; size, quality and editing conditions may vary
 - [Grok Imagine Image](https://llmpricing.dev/m/xai/grok-imagine-image/) — xAI, published tariff from $0.02 per image; size, quality and editing conditions may vary
 - [Grok Imagine Image 2.0](https://llmpricing.dev/m/xai/grok-imagine-image-2.0/) — xAI, published tariff from $0.04 per image; size, quality and editing conditions may vary
+- [Nano Banana 3](https://llmpricing.dev/m/google/gemini-nano-banana-3/) — Google Gemini API, published tariff from $0.034 per image; size, quality and editing conditions may vary
 - [Qwen Image 2.0](https://llmpricing.dev/m/alibaba/qwen-image-2.0/) — Alibaba Cloud Model Studio, published tariff from $0.035 per image; size, quality and editing conditions may vary
 - [Qwen Image 2.0 Pro](https://llmpricing.dev/m/alibaba/qwen-image-2.0-pro/) — Alibaba Cloud Model Studio, published tariff from $0.075 per image; size, quality and editing conditions may vary
 - [Wan2.7 Image](https://llmpricing.dev/m/misc/wan2.7-image/) — Alibaba Cloud Model Studio, published tariff from $0.03 per image; size, quality and editing conditions may vary
@@ -193,6 +195,8 @@ Normalized data is published as free static JSON (CC BY 4.0, no key required):
 - [Ideogram-v2](https://llmpricing.dev/m/ideogramai/ideogram-v2/) — Ideogram, published tariff from $0.05 per image; size, quality and editing conditions may vary
 - [Ideogram-v2a](https://llmpricing.dev/m/ideogramai/ideogram-v2a/) — Ideogram, published tariff from $0.04 per image; size, quality and editing conditions may vary
 - [Ideogram-v2a-Turbo](https://llmpricing.dev/m/ideogramai/ideogram-v2a-turbo/) — Ideogram, published tariff from $0.025 per image; size, quality and editing conditions may vary
+- [Imagen-4](https://llmpricing.dev/m/google/imagen-4/) — Google Vertex AI, published tariff from $0.04 per image; size, quality and editing conditions may vary
+- [Imagen-4-Fast](https://llmpricing.dev/m/google/imagen-4-fast/) — Google Vertex AI, published tariff from $0.02 per image; size, quality and editing conditions may vary
 - [Muse Image 1.0](https://llmpricing.dev/m/meta/muse-image-1.0/) — Meta Model API, published tariff from $0.01 per image; size, quality and editing conditions may vary
 - [Recraft V2](https://llmpricing.dev/m/recraft/recraft-v2/) — Recraft, published tariff from $0.022 per image; size, quality and editing conditions may vary
 - [Recraft V3](https://llmpricing.dev/m/recraft/recraft-v3/) — Recraft, published tariff from $0.04 per image; size, quality and editing conditions may vary
