@@ -6,7 +6,7 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:51:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:19:02 GMT</lastBuildDate>
     <item>
       <title>Kimi K3.2 Flash</title>
       <link>https://llmpricing.dev/m/moonshotai/kimi-k3.2-flash/</link>
@@ -128,6 +128,12 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>DeepSeek V4.1 Flash 1214 Unrestricted</title>
+      <link>https://llmpricing.dev/m/deepseek/deepseek-v4-1-flash-1214-unrestricted/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4-1-flash-1214-unrestricted/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Seed 2.2 Turbo</title>
       <link>https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</guid>
@@ -140,9 +146,21 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Arrow 2.5 (QuiverAI)</title>
+      <link>https://llmpricing.dev/m/quiver/arrow-2.5/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/quiver/arrow-2.5/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Arrow 2.5 Telos</title>
       <link>https://llmpricing.dev/m/quiverai/arrow-2.5-telos/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/quiverai/arrow-2.5-telos/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Arrow 2.5 Telos (QuiverAI)</title>
+      <link>https://llmpricing.dev/m/quiver/arrow-2.5-telos/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/quiver/arrow-2.5-telos/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -173,12 +191,6 @@
       <title>Obliteratus Kimi K3.1 Pro</title>
       <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-obliterated/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-obliterated/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ScaleDown: Toolcall Fast (free)</title>
-      <link>https://llmpricing.dev/m/scaledown/toolcall-fast-free/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall-fast-free/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -254,6 +266,12 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Qwen4 35B A3B Heretic (Creekside)</title>
+      <link>https://llmpricing.dev/m/creekside/qwen4-35b-a3b-uncensored/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/creekside/qwen4-35b-a3b-uncensored/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>GLM 5.3 Flash Cybersecurity</title>
       <link>https://llmpricing.dev/m/zhipuai/glm-5.3-flash-cybersecurity/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.3-flash-cybersecurity/</guid>
@@ -287,24 +305,6 @@
       <title>Gemma 4 26B Uncensored (RouterHub)</title>
       <link>https://llmpricing.dev/m/google/gemma-4-26b-uncensored/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/google/gemma-4-26b-uncensored/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GLM 5.3 Flash Uncensored Roleplay (RouterHub)</title>
-      <link>https://llmpricing.dev/m/zhipuai/glm-5.3-flash-uncensored-roleplay/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.3-flash-uncensored-roleplay/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Qwen4 35B A3B Uncensored TEE</title>
-      <link>https://llmpricing.dev/m/tee/qwen4-35b-a3b-uncensored/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/tee/qwen4-35b-a3b-uncensored/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Qwen4 Abliterated (RouterHub)</title>
-      <link>https://llmpricing.dev/m/routerhub/qwen4-abliterated/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/routerhub/qwen4-abliterated/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
