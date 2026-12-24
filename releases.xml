@@ -6,7 +6,31 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:19:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:19:05 GMT</lastBuildDate>
+    <item>
+      <title>Hy4.1 flash</title>
+      <link>https://llmpricing.dev/m/tencent/hy4.1-flash/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/tencent/hy4.1-flash/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Arlen</title>
+      <link>https://llmpricing.dev/m/misc/arlen-1/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/misc/arlen-1/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Arlen 1</title>
+      <link>https://llmpricing.dev/m/abliteration-ai/arlen-1/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/abliteration-ai/arlen-1/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>OrcaCyber GLM 5.4</title>
+      <link>https://llmpricing.dev/m/zhipuai/orcacyber-glm-5.4/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/orcacyber-glm-5.4/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Kimi K3.2 Flash</title>
       <link>https://llmpricing.dev/m/moonshotai/kimi-k3.2-flash/</link>
@@ -23,12 +47,6 @@
       <title>Claude Sonnet 5.6</title>
       <link>https://llmpricing.dev/m/anthropic/claude-sonnet-5-6/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/anthropic/claude-sonnet-5-6/</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DeepSeek: DeepSeek V4.1 Flash 1214 Ultrafast</title>
-      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-ultrafast/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-ultrafast/</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -116,7 +134,7 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Nex AGI: Nex-IC</title>
+      <title>Nex AGI: Nex-IC (new)</title>
       <link>https://llmpricing.dev/m/nex-agi/nex-ic/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/nex-agi/nex-ic/</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
@@ -191,6 +209,12 @@
       <title>Obliteratus Kimi K3.1 Pro</title>
       <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-obliterated/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-obliterated/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ScaleDown: Toolcall Fast</title>
+      <link>https://llmpricing.dev/m/scaledown/toolcall-fast/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall-fast/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -282,30 +306,6 @@
       <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-cyber/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-cyber/</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Muse Ember 1.1</title>
-      <link>https://llmpricing.dev/m/meta/muse-ember-1.1/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/meta/muse-ember-1.1/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>OrcaCyber Qwen4 35B A3B</title>
-      <link>https://llmpricing.dev/m/orca/orcacyber-qwen4-35b-a3b/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/orca/orcacyber-qwen4-35b-a3b/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Qwen Audio 3.1 Understanding</title>
-      <link>https://llmpricing.dev/m/alibaba/qwen-audio-3.1-understanding/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/alibaba/qwen-audio-3.1-understanding/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Gemma 4 26B Uncensored (RouterHub)</title>
-      <link>https://llmpricing.dev/m/google/gemma-4-26b-uncensored/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/google/gemma-4-26b-uncensored/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
