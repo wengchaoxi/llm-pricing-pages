@@ -6,7 +6,25 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:34:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:09:51 GMT</lastBuildDate>
+    <item>
+      <title>CyberSeek 1214</title>
+      <link>https://llmpricing.dev/m/lyber/cyberseek-1214/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/lyber/cyberseek-1214/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>HY4.1 Flash Uncensored NVFP4</title>
+      <link>https://llmpricing.dev/m/lyber/hy4.1-flash-abliterated/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/lyber/hy4.1-flash-abliterated/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ling 3.3 Flash</title>
+      <link>https://llmpricing.dev/m/inclusionai/ling-3.3-flash/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/inclusionai/ling-3.3-flash/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>GLM 5.4 Abliterated</title>
       <link>https://llmpricing.dev/m/zhipuai/glm-5.4-abliterated/</link>
@@ -17,6 +35,12 @@
       <title>Hy4.1 flash</title>
       <link>https://llmpricing.dev/m/tencent/hy4.1-flash/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/tencent/hy4.1-flash/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Laser Blue</title>
+      <link>https://llmpricing.dev/m/fortytwo/laser-blue/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/fortytwo/laser-blue/</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -114,6 +138,12 @@
       <link>https://llmpricing.dev/m/stepfun/stepaudio-3-chat/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/stepfun/stepaudio-3-chat/</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Auto</title>
+      <link>https://llmpricing.dev/m/vercel/auto/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/vercel/auto/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>DeepSeek V4.1 Flash 1214 Abliterated</title>
@@ -276,36 +306,6 @@
       <link>https://llmpricing.dev/m/thinkingmachines/inkling-2-mini-base/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/thinkingmachines/inkling-2-mini-base/</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ergo Abliterated</title>
-      <link>https://llmpricing.dev/m/lyber/ergo-abliterated/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/lyber/ergo-abliterated/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Qwen4 35B A3B Abliterated (DealignAI)</title>
-      <link>https://llmpricing.dev/m/dealignai/qwen4-35b-a3b-abliterated/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/dealignai/qwen4-35b-a3b-abliterated/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Obliteratus Kimi K3.1 Pro</title>
-      <link>https://llmpricing.dev/m/moonshotai/obliteratus-kimi-k3-1-pro/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/obliteratus-kimi-k3-1-pro/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Orion Plus 27.1</title>
-      <link>https://llmpricing.dev/m/substrate-ai/orion-plus-27.1/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/substrate-ai/orion-plus-27.1/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Qwen4 35B A3B Heretic (Creekside)</title>
-      <link>https://llmpricing.dev/m/creekside/qwen4-35b-a3b-uncensored/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/creekside/qwen4-35b-a3b-uncensored/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
