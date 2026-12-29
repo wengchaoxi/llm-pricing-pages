@@ -6,18 +6,18 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:20:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:06:17 GMT</lastBuildDate>
+    <item>
+      <title>GLM 5.4 Uncensored</title>
+      <link>https://llmpricing.dev/m/zhipuai/glm-5.4-uncensored/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.4-uncensored/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>DeepSeek V4.1 Flash Abliterated Fast</title>
       <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-abliterated-fast/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-abliterated-fast/</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GLM 5.4 Uncensored (Free)</title>
-      <link>https://llmpricing.dev/m/zhipuai/glm-5.4-uncensored-free/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.4-uncensored-free/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Ling 3.3 Flash</title>
@@ -122,6 +122,12 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Abliterated Large Flash v2</title>
+      <link>https://llmpricing.dev/m/abliteration-ai/abliterated-model-large-flash-v2/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/abliteration-ai/abliterated-model-large-flash-v2/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>INTELLECT-4 (free)</title>
       <link>https://llmpricing.dev/m/prime-intellect/intellect-4-free/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/prime-intellect/intellect-4-free/</guid>
@@ -170,7 +176,7 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>DeepSeek V4.1 Flash 1214 Abliterated</title>
+      <title>DeepSeek V4.1 Flash 1214 Abliterated (consensusprotocol)</title>
       <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-abliterated/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-abliterated/</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
@@ -198,12 +204,6 @@
       <link>https://llmpricing.dev/m/nex-agi/nex-ic/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/nex-agi/nex-ic/</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Abliterated Large Flash v2</title>
-      <link>https://llmpricing.dev/m/abliteration-ai/abliteration-abliterated-model-large-flash-v2/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/abliteration-ai/abliteration-abliterated-model-large-flash-v2/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Coze 2.2 Turbo</title>
@@ -272,6 +272,12 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Obliteratus Kimi K3.1 Pro</title>
+      <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-obliterated/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-obliterated/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>ScaleDown: Toolcall Fast</title>
       <link>https://llmpricing.dev/m/scaledown/toolcall-fast/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall-fast/</guid>
@@ -300,12 +306,6 @@
       <link>https://llmpricing.dev/m/sensenova/sensenova-6.9-flash/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/sensenova/sensenova-6.9-flash/</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GPT-6 Luna Healthcare</title>
-      <link>https://llmpricing.dev/m/openai/gpt-6-luna-healthcare/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/openai/gpt-6-luna-healthcare/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
