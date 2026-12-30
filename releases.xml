@@ -6,7 +6,25 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:06:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:01:32 GMT</lastBuildDate>
+    <item>
+      <title>ALIA 40B Instruct</title>
+      <link>https://llmpricing.dev/m/bsc-lt/alia-40b-instruct/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/bsc-lt/alia-40b-instruct/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>NemoChonk Nano 95B A7B Uncensored</title>
+      <link>https://llmpricing.dev/m/openuncensored/nemochonk-nano-95b-a7b-uncensored/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/openuncensored/nemochonk-nano-95b-a7b-uncensored/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SOV-Omni 1 Mini</title>
+      <link>https://llmpricing.dev/m/salesforce-sovereign-intelligence/sov-omni-1-mini/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/salesforce-sovereign-intelligence/sov-omni-1-mini/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>GLM 5.4 Uncensored</title>
       <link>https://llmpricing.dev/m/zhipuai/glm-5.4-uncensored/</link>
@@ -122,12 +140,6 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Abliterated Large Flash v2</title>
-      <link>https://llmpricing.dev/m/abliteration-ai/abliterated-model-large-flash-v2/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/abliteration-ai/abliterated-model-large-flash-v2/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>INTELLECT-4 (free)</title>
       <link>https://llmpricing.dev/m/prime-intellect/intellect-4-free/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/prime-intellect/intellect-4-free/</guid>
@@ -176,6 +188,12 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Auto</title>
+      <link>https://llmpricing.dev/m/vercel/auto/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/vercel/auto/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>DeepSeek V4.1 Flash 1214 Abliterated (consensusprotocol)</title>
       <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-abliterated/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-abliterated/</guid>
@@ -204,6 +222,12 @@
       <link>https://llmpricing.dev/m/nex-agi/nex-ic/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/nex-agi/nex-ic/</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Abliterated Large Flash v2</title>
+      <link>https://llmpricing.dev/m/abliteration-ai/abliteration-abliterated-model-large-flash-v2/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/abliteration-ai/abliteration-abliterated-model-large-flash-v2/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Coze 2.2 Turbo</title>
@@ -272,12 +296,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Obliteratus Kimi K3.1 Pro</title>
-      <link>https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-obliterated/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/moonshotai/kimi-k3.1-pro-obliterated/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>ScaleDown: Toolcall Fast</title>
       <link>https://llmpricing.dev/m/scaledown/toolcall-fast/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall-fast/</guid>
@@ -287,24 +305,6 @@
       <title>DeepSeek V4.1 Flash 1214</title>
       <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>deepseek-v4.1-flash-latest</title>
-      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-latest/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-latest/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>MiniMax-M4-Highspeed</title>
-      <link>https://llmpricing.dev/m/minimax/minimax-m4-highspeed/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/minimax/minimax-m4-highspeed/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>SenseNova 6.9 Flash</title>
-      <link>https://llmpricing.dev/m/sensenova/sensenova-6.9-flash/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/sensenova/sensenova-6.9-flash/</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
