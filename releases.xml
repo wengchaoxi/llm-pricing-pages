@@ -6,7 +6,55 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:01:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:58:39 GMT</lastBuildDate>
+    <item>
+      <title>Crux-Alpha Free</title>
+      <link>https://llmpricing.dev/m/misc/crux-alpha-free/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/misc/crux-alpha-free/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DeepSeek-RSI</title>
+      <link>https://llmpricing.dev/m/deepseek/deepseek-rsi/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-rsi/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DeepSeek-RSI (Thinking)</title>
+      <link>https://llmpricing.dev/m/deepseek/deepseek-rsi-thinking/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-rsi-thinking/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Inkling 2 Mini Uncensored (non-TEE)</title>
+      <link>https://llmpricing.dev/m/openuncensored/inkling-2-mini-uncensored/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/openuncensored/inkling-2-mini-uncensored/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Inkling 2 Small Uncensored</title>
+      <link>https://llmpricing.dev/m/openuncensored/inkling-2-small-uncensored/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/openuncensored/inkling-2-small-uncensored/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Muse Glimmer 1.5 30B Uncensored</title>
+      <link>https://llmpricing.dev/m/meta/muse-glimmer-1.5-30b-uncensored/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/meta/muse-glimmer-1.5-30b-uncensored/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Nipux Blitz-1</title>
+      <link>https://llmpricing.dev/m/nipux/blitz-1/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/nipux/blitz-1/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Qwen3.6 35B A3B Uncensored (Aggressive)</title>
+      <link>https://llmpricing.dev/m/hauhaucs/qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/hauhaucs/qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>ALIA 40B Instruct</title>
       <link>https://llmpricing.dev/m/bsc-lt/alia-40b-instruct/</link>
@@ -17,12 +65,6 @@
       <title>NemoChonk Nano 95B A7B Uncensored</title>
       <link>https://llmpricing.dev/m/openuncensored/nemochonk-nano-95b-a7b-uncensored/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/openuncensored/nemochonk-nano-95b-a7b-uncensored/</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>SOV-Omni 1 Mini</title>
-      <link>https://llmpricing.dev/m/salesforce-sovereign-intelligence/sov-omni-1-mini/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/salesforce-sovereign-intelligence/sov-omni-1-mini/</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -188,15 +230,15 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Auto</title>
-      <link>https://llmpricing.dev/m/vercel/auto/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/vercel/auto/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>DeepSeek V4.1 Flash 1214 Abliterated (consensusprotocol)</title>
       <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-abliterated/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-abliterated/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DeepSeek V4.1 Flash Abliterated Latest</title>
+      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-abliterated-latest/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-abliterated-latest/</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -221,6 +263,12 @@
       <title>Nex AGI: Nex-IC</title>
       <link>https://llmpricing.dev/m/nex-agi/nex-ic/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/nex-agi/nex-ic/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ultramarine 1.5 Flash</title>
+      <link>https://llmpricing.dev/m/paperinstruments/ultramarine-1.5-flash/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/paperinstruments/ultramarine-1.5-flash/</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -258,54 +306,6 @@
       <link>https://llmpricing.dev/m/quiver/arrow-2.5/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/quiver/arrow-2.5/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Arrow 2.5 Telos</title>
-      <link>https://llmpricing.dev/m/quiverai/arrow-2.5-telos/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/quiverai/arrow-2.5-telos/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Arrow 2.5 Telos (QuiverAI)</title>
-      <link>https://llmpricing.dev/m/quiver/arrow-2.5-telos/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/quiver/arrow-2.5-telos/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DeepSeek V4.1 Flash 1214 Abliterated (Dealign) Thinking</title>
-      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-abliterated-thinking/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-abliterated-thinking/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DeepSeek V4.1 Flash 1214 Uncensored</title>
-      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-uncensored/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-uncensored/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DeepSeek V4.1 Flash 1214 Uncensored (DealignAI) Thinking</title>
-      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-uncensored-thinking/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214-uncensored-thinking/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Fugu Max v2</title>
-      <link>https://llmpricing.dev/m/sakana/fugu-max-v2/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/sakana/fugu-max-v2/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ScaleDown: Toolcall Fast</title>
-      <link>https://llmpricing.dev/m/scaledown/toolcall-fast/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/scaledown/toolcall-fast/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DeepSeek V4.1 Flash 1214</title>
-      <link>https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4.1-flash-1214/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
