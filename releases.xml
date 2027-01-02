@@ -6,7 +6,19 @@
     <atom:link href="https://llmpricing.dev/releases.xml" rel="self" type="application/rss+xml" />
     <description>New large language model releases, each linking to its pricing and capability page on LLM Pricing.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:18:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:48:48 GMT</lastBuildDate>
+    <item>
+      <title>River-1-Base</title>
+      <link>https://llmpricing.dev/m/river/river-1-base/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/river/river-1-base/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Synth 2.6 Flash R</title>
+      <link>https://llmpricing.dev/m/misc/synth-2.6-flash-r/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/misc/synth-2.6-flash-r/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Doubao Seed 2.1 Pro</title>
       <link>https://llmpricing.dev/m/bytedance-seed/doubao-seed-2.1-pro/</link>
@@ -122,12 +134,6 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>HY4.1 Flash Uncensored NVFP4</title>
-      <link>https://llmpricing.dev/m/lyber/hy4.1-flash-abliterated/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/lyber/hy4.1-flash-abliterated/</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>GLM 5.4 Abliterated</title>
       <link>https://llmpricing.dev/m/zhipuai/glm-5.4-abliterated/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/zhipuai/glm-5.4-abliterated/</guid>
@@ -192,12 +198,6 @@
       <link>https://llmpricing.dev/m/subquadratic/subq-savant-1.5/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/subquadratic/subq-savant-1.5/</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Abliterated Large Flash v2</title>
-      <link>https://llmpricing.dev/m/abliteration-ai/abliterated-model-large-flash-v2/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/abliteration-ai/abliterated-model-large-flash-v2/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>INTELLECT-4 (free)</title>
@@ -290,6 +290,12 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Abliterated Large Flash v2</title>
+      <link>https://llmpricing.dev/m/abliteration-ai/abliteration-abliterated-model-large-flash-v2/</link>
+      <guid isPermaLink="true">https://llmpricing.dev/m/abliteration-ai/abliteration-abliterated-model-large-flash-v2/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Coze 2.2 Turbo</title>
       <link>https://llmpricing.dev/m/bytedance-seed/coze-2.2-turbo/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/bytedance-seed/coze-2.2-turbo/</guid>
@@ -299,12 +305,6 @@
       <title>DeepSeek V4.1 Flash 1214 Unrestricted</title>
       <link>https://llmpricing.dev/m/deepseek/deepseek-v4-1-flash-1214-unrestricted/</link>
       <guid isPermaLink="true">https://llmpricing.dev/m/deepseek/deepseek-v4-1-flash-1214-unrestricted/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Seed 2.2 Turbo</title>
-      <link>https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</link>
-      <guid isPermaLink="true">https://llmpricing.dev/m/bytedance-seed/seed-2.2-turbo/</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
